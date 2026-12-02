@@ -1,36 +1,44 @@
 {
-  "geradoEm": "2026-12-01T09:58:20.932Z",
-  "data": "2026-12-01",
+  "geradoEm": "2026-12-02T09:58:18.847Z",
+  "data": "2026-12-02",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "nome": "CazéTV",
       "logo": "https://yt3.ggpht.com/Zm3t3pgNIYY1HgkWYaWmU3E--oljMiWqX_2Ig4zkxziTkP3VOR9TGUmgJAPu7XrhP06ebxDg=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 3,
+      "totalLives": 4,
       "lives": [
         {
-          "videoId": "Ds4l0-Q90F0",
-          "titulo": "AO VIVO: TÊNIS DE MESA | BRASIL X FRANÇA | COPA DO MUNDO POR EQUIPES MISTAS",
-          "thumbnail": "https://i.ytimg.com/vi/Ds4l0-Q90F0/hqdefault.jpg?v=6b0c999f",
-          "horarioAgendadoUTC": "2026-12-01T09:30:00Z",
-          "horarioBrasilia": "01/12, 06:30",
-          "link": "https://www.youtube.com/watch?v=Ds4l0-Q90F0"
+          "videoId": "YnniGfjokn8",
+          "titulo": "AO VIVO: REAL SOCIEDAD X REAL MADRID | LALIGA 26/27 | 23ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/YnniGfjokn8/hqdefault.jpg?v=6b0dcfc6",
+          "horarioAgendadoUTC": "2026-12-02T17:00:00Z",
+          "horarioBrasilia": "02/12, 14:00",
+          "link": "https://www.youtube.com/watch?v=YnniGfjokn8"
         },
         {
-          "videoId": "KmEkWbcxNn0",
-          "titulo": "AO VIVO: FRANÇA X UGANDA | COPA DO MUNDO SUB-17 2026 | 16 AVOS DE FINAL",
-          "thumbnail": "https://i.ytimg.com/vi/KmEkWbcxNn0/hqdefault.jpg?v=6b0c985d",
-          "horarioAgendadoUTC": "2026-12-01T15:00:00Z",
-          "horarioBrasilia": "01/12, 12:00",
-          "link": "https://www.youtube.com/watch?v=KmEkWbcxNn0"
+          "videoId": "WSo2eKx3YaQ",
+          "titulo": "AO VIVO: MANCHESTER CITY X LEEDS | PREMIER LEAGUE 26/27 | 13ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/WSo2eKx3YaQ/hqdefault.jpg?v=6b0da857",
+          "horarioAgendadoUTC": "2026-12-02T18:45:00Z",
+          "horarioBrasilia": "02/12, 15:45",
+          "link": "https://www.youtube.com/watch?v=WSo2eKx3YaQ"
         },
         {
-          "videoId": "UF06fKVBMIM",
-          "titulo": "AO VIVO: CORINTHIANS X RED BULL BRAGANTINO | COPINHA F 2026 | 3ª RODADA",
-          "thumbnail": "https://i.ytimg.com/vi/UF06fKVBMIM/hqdefault.jpg?v=6b0da74e",
-          "horarioAgendadoUTC": "2026-12-01T17:30:00Z",
-          "horarioBrasilia": "01/12, 14:30",
-          "link": "https://www.youtube.com/watch?v=UF06fKVBMIM"
+          "videoId": "sYjapNgkIEw",
+          "titulo": "AO VIVO: BARCELONA X ATLÉTICO DE MADRID | LALIGA 26/27 | 23ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/sYjapNgkIEw/hqdefault.jpg?v=6b0dd017",
+          "horarioAgendadoUTC": "2026-12-02T19:30:00Z",
+          "horarioBrasilia": "02/12, 16:30",
+          "link": "https://www.youtube.com/watch?v=sYjapNgkIEw"
+        },
+        {
+          "videoId": "djYK6lMheNs",
+          "titulo": "AO VIVO: ATHLETICO-PR X SÃO PAULO | BRASILEIRÃO 2026 | 38ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/djYK6lMheNs/hqdefault.jpg?v=6afe16e9",
+          "horarioAgendadoUTC": "2026-12-02T22:20:00Z",
+          "horarioBrasilia": "02/12, 19:20",
+          "link": "https://www.youtube.com/watch?v=djYK6lMheNs"
         }
       ],
       "erro": null
@@ -42,36 +50,36 @@
       "totalLives": 4,
       "lives": [
         {
-          "videoId": "q4p5N-I0ocg",
-          "titulo": "AO VIVO! PRIMEIRA DESCIDA ANALISA JOGOS DA SEMANA 12 DA NFL #podcast | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/q4p5N-I0ocg/hqdefault.jpg?v=6b0d7efb",
-          "horarioAgendadoUTC": "2026-12-01T14:00:00Z",
-          "horarioBrasilia": "01/12, 11:00",
-          "link": "https://www.youtube.com/watch?v=q4p5N-I0ocg"
+          "videoId": "KOJw9KSSlHI",
+          "titulo": "AO VIVO: MONTE CARMELO X NORDE VÔLEI | SUPERLIGA MASCULINA 2026/27 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/KOJw9KSSlHI/hqdefault.jpg?v=6b0d898d",
+          "horarioAgendadoUTC": "2026-12-02T21:00:00Z",
+          "horarioBrasilia": "02/12, 18:00",
+          "link": "https://www.youtube.com/watch?v=KOJw9KSSlHI"
         },
         {
-          "videoId": "Z-_yhF5SSKI",
-          "titulo": "AO VIVO! NA PONTA DOS DEDOS ANALISA VITÓRIA DE KIMI ANTONELLI NO GP DO CATAR! #podcast | ge.globo",
-          "thumbnail": "https://i.ytimg.com/vi/Z-_yhF5SSKI/hqdefault.jpg?v=6b0d8057",
-          "horarioAgendadoUTC": "2026-12-01T17:00:00Z",
-          "horarioBrasilia": "01/12, 14:00",
-          "link": "https://www.youtube.com/watch?v=Z-_yhF5SSKI"
+          "videoId": "iadhUo7vWoQ",
+          "titulo": "AO VIVO: PRÊMIO BRASIL OLÍMPICO 2026 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/iadhUo7vWoQ/hqdefault.jpg?v=6b0f4db2",
+          "horarioAgendadoUTC": "2026-12-02T21:45:00Z",
+          "horarioBrasilia": "02/12, 18:45",
+          "link": "https://www.youtube.com/watch?v=iadhUo7vWoQ"
         },
         {
-          "videoId": "C2Es-jgaAtk",
-          "titulo": "AO VIVO: CAMPINAS X SUZANO | SUPERLIGA MASCULINA 2026/27 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/C2Es-jgaAtk/hqdefault.jpg?v=6b0b1280",
-          "horarioAgendadoUTC": "2026-12-01T21:00:00Z",
-          "horarioBrasilia": "01/12, 18:00",
-          "link": "https://www.youtube.com/watch?v=C2Es-jgaAtk"
+          "videoId": "02_dR_Gcyik",
+          "titulo": "SANTOS X BOTAFOGO | AO VIVO E COM IMAGENS | BRASILEIRÃO 2026 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/02_dR_Gcyik/hqdefault.jpg?v=6b0df43c",
+          "horarioAgendadoUTC": "2026-12-02T23:00:00Z",
+          "horarioBrasilia": "02/12, 20:00",
+          "link": "https://www.youtube.com/watch?v=02_dR_Gcyik"
         },
         {
-          "videoId": "PjdJ_d6EStI",
-          "titulo": "AO VIVO! GRÊMIO, INTER, MIRASSOL, BOTAFOGO...QUEM VAI CAIR? | Denilson show | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/PjdJ_d6EStI/hqdefault.jpg?v=6b0d971c",
-          "horarioAgendadoUTC": "2026-12-01T23:30:00Z",
-          "horarioBrasilia": "01/12, 20:30",
-          "link": "https://www.youtube.com/watch?v=PjdJ_d6EStI"
+          "videoId": "rSma9UQVO9Q",
+          "titulo": "AO VIVO: FLAMENGO X CHAPECOENSE | PRÉ-JOGO | BRASILEIRÃO 2026 | Premiere",
+          "thumbnail": "https://i.ytimg.com/vi/rSma9UQVO9Q/hqdefault.jpg?v=6b0f4f03",
+          "horarioAgendadoUTC": "2026-12-02T23:30:00Z",
+          "horarioBrasilia": "02/12, 20:30",
+          "link": "https://www.youtube.com/watch?v=rSma9UQVO9Q"
         }
       ],
       "erro": null
@@ -80,16 +88,34 @@
       "canalId": "UCs-6sCz2LJm1PrWQN4ErsPw",
       "nome": "TNT Sports Brasil",
       "logo": "https://yt3.ggpht.com/VQ2IGEcrhMSpuFb3RFDQOsVV9xI0shwQVorL8VLUGUGaV61Va1UMo4iwFOBVfOsrwTTYET22Hdk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 1,
+      "lives": [
+        {
+          "videoId": "TBeg8cFoStc",
+          "titulo": "AO VIVO: CHEGOU O GRANDE DIA! TUDO DA ÚLTIMA RODADA DO BRASILEIRÃO!",
+          "thumbnail": "https://i.ytimg.com/vi/TBeg8cFoStc/hqdefault.jpg?v=6b0ed52e",
+          "horarioAgendadoUTC": "2026-12-02T11:30:00Z",
+          "horarioBrasilia": "02/12, 08:30",
+          "link": "https://www.youtube.com/watch?v=TBeg8cFoStc"
+        }
+      ],
       "erro": null
     },
     {
       "canalId": "UCw5-xj3AKqEizC7MvHaIPqA",
       "nome": "ESPN Brasil",
       "logo": "https://yt3.ggpht.com/atSFp-_qcwnDISOTP77d1_noGzZ0fQ-ogLumFMNzdDJVWbJwueHbDeeSAezGe0gKgf9zmx8YgQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 1,
+      "lives": [
+        {
+          "videoId": "_inY_dZjKZ0",
+          "titulo": "BOURNEMOUTH X BRIGHTON AO VIVO: JOGO DA PREMIER LEAGUE COM IMAGENS E DE GRAÇA | ESPN",
+          "thumbnail": "https://i.ytimg.com/vi/_inY_dZjKZ0/hqdefault.jpg?v=6b05f620",
+          "horarioAgendadoUTC": "2026-12-02T20:10:00Z",
+          "horarioBrasilia": "02/12, 17:10",
+          "link": "https://www.youtube.com/watch?v=_inY_dZjKZ0"
+        }
+      ],
       "erro": null
     },
     {
@@ -99,12 +125,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "LKHZSVL_NKo",
-          "titulo": "FREIBURG X RB LEIPZIG | JOGO COMPLETO | BUNDESLIGA",
-          "thumbnail": "https://i.ytimg.com/vi/LKHZSVL_NKo/hqdefault.jpg?v=6b0d9645",
-          "horarioAgendadoUTC": "2026-12-01T17:00:00Z",
-          "horarioBrasilia": "01/12, 14:00",
-          "link": "https://www.youtube.com/watch?v=LKHZSVL_NKo"
+          "videoId": "JoFhvKLe7Jg",
+          "titulo": "AL ETTIFAQ X AL HILAL | JOGO COMPLETO | SAUDI PRO LEAGUE",
+          "thumbnail": "https://i.ytimg.com/vi/JoFhvKLe7Jg/hqdefault.jpg?v=6b0d9739",
+          "horarioAgendadoUTC": "2026-12-02T17:00:00Z",
+          "horarioBrasilia": "02/12, 14:00",
+          "link": "https://www.youtube.com/watch?v=JoFhvKLe7Jg"
         }
       ],
       "erro": null
@@ -129,15 +155,23 @@
       "canalId": "UCMcc9elPZGpg6eU4i3YaCpA",
       "nome": "SportyNet",
       "logo": "https://yt3.ggpht.com/gljY0R_KSQ6j9HLIgFWayZnekdpxPfCH-aKmm_2OFV5nru3CuGMtPTL8cG0qliPcM65gtTPb=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
+      "totalLives": 2,
       "lives": [
         {
-          "videoId": "FV1QvD8T5oE",
-          "titulo": "INTER DE MILÃO X GENOA: AO VIVO E COM IMAGENS | OITAVAS DE FINAL | COPA DA ITÁLIA",
-          "thumbnail": "https://i.ytimg.com/vi/FV1QvD8T5oE/hqdefault.jpg?v=6b0469c6",
-          "horarioAgendadoUTC": "2026-12-01T20:00:00Z",
-          "horarioBrasilia": "01/12, 17:00",
-          "link": "https://www.youtube.com/watch?v=FV1QvD8T5oE"
+          "videoId": "X-JbwimDIlU",
+          "titulo": "COMO X CREMONESE: AO VIVO E COM IMAGENS | OITAVAS DE FINAL | COPA DA ITÁLIA",
+          "thumbnail": "https://i.ytimg.com/vi/X-JbwimDIlU/hqdefault.jpg?v=6b09c716",
+          "horarioAgendadoUTC": "2026-12-02T20:00:00Z",
+          "horarioBrasilia": "02/12, 17:00",
+          "link": "https://www.youtube.com/watch?v=X-JbwimDIlU"
+        },
+        {
+          "videoId": "LNOJkGQM9H4",
+          "titulo": "TOLUCA x CRUZ AZUL: AO VIVO, COM IMAGENS E EXCLUSIVO| SEMIFINAL (IDA) |CAMPEONATO MEXICANO",
+          "thumbnail": "https://i.ytimg.com/vi/LNOJkGQM9H4/hqdefault.jpg?v=6b0dfc69",
+          "horarioAgendadoUTC": "2026-12-03T01:30:00Z",
+          "horarioBrasilia": "02/12, 22:30",
+          "link": "https://www.youtube.com/watch?v=LNOJkGQM9H4"
         }
       ],
       "erro": null
@@ -149,28 +183,28 @@
       "totalLives": 3,
       "lives": [
         {
-          "videoId": "uKtXtuiiwQQ",
-          "titulo": "UOL NEWS ESPORTE | 1 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/uKtXtuiiwQQ/hqdefault.jpg?v=6b09f061",
-          "horarioAgendadoUTC": "2026-12-01T11:30:00Z",
-          "horarioBrasilia": "01/12, 08:30",
-          "link": "https://www.youtube.com/watch?v=uKtXtuiiwQQ"
+          "videoId": "-hoIEZWb4ac",
+          "titulo": "UOL NEWS ESPORTE | 2 DE DEZEMBRO",
+          "thumbnail": "https://i.ytimg.com/vi/-hoIEZWb4ac/hqdefault.jpg?v=6b09f0ba",
+          "horarioAgendadoUTC": "2026-12-02T11:30:00Z",
+          "horarioBrasilia": "02/12, 08:30",
+          "link": "https://www.youtube.com/watch?v=-hoIEZWb4ac"
         },
         {
-          "videoId": "i-BJX0ALZM0",
-          "titulo": "DE PRIMEIRA | 1 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/i-BJX0ALZM0/hqdefault.jpg?v=6b09cbe3",
-          "horarioAgendadoUTC": "2026-12-01T16:30:00Z",
-          "horarioBrasilia": "01/12, 13:30",
-          "link": "https://www.youtube.com/watch?v=i-BJX0ALZM0"
+          "videoId": "5atvnRJBKrk",
+          "titulo": "DE PRIMEIRA | 2 DE DEZEMBRO",
+          "thumbnail": "https://i.ytimg.com/vi/5atvnRJBKrk/hqdefault.jpg?v=6b09cc35",
+          "horarioAgendadoUTC": "2026-12-02T16:30:00Z",
+          "horarioBrasilia": "02/12, 13:30",
+          "link": "https://www.youtube.com/watch?v=5atvnRJBKrk"
         },
         {
-          "videoId": "jamateXb6BQ",
-          "titulo": "CARTÃO VERMELHO | 1 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/jamateXb6BQ/hqdefault.jpg?v=6b09f88f",
-          "horarioAgendadoUTC": "2026-12-01T21:00:00Z",
-          "horarioBrasilia": "01/12, 18:00",
-          "link": "https://www.youtube.com/watch?v=jamateXb6BQ"
+          "videoId": "EJ4O1zHanbE",
+          "titulo": "FIM DE PAPO | 2 DE DEZEMBRO",
+          "thumbnail": "https://i.ytimg.com/vi/EJ4O1zHanbE/hqdefault.jpg?v=6b09f4a6",
+          "horarioAgendadoUTC": "2026-12-02T21:00:00Z",
+          "horarioBrasilia": "02/12, 18:00",
+          "link": "https://www.youtube.com/watch?v=EJ4O1zHanbE"
         }
       ],
       "erro": null
@@ -179,25 +213,8 @@
       "canalId": "UCH-BU-Os3JSo2L8lBQxE8KA",
       "nome": "Xsports",
       "logo": "https://yt3.ggpht.com/CTQyaT5nUAWjH0Vb-WIOrecZ3f4mAlS1N4niAFtIAX-g8gpTxITlkOY-dnRyh3th_1HxJ7KE=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
-      "lives": [
-        {
-          "videoId": "5Dy8hfZA17o",
-          "titulo": "AO VIVO: JUVENTUS X BULLERS | LIBERTADORES DE FUTEBOL DE AREIA",
-          "thumbnail": "https://i.ytimg.com/vi/5Dy8hfZA17o/hqdefault.jpg?v=6b0dd411",
-          "horarioAgendadoUTC": "2026-12-01T12:50:00Z",
-          "horarioBrasilia": "01/12, 09:50",
-          "link": "https://www.youtube.com/watch?v=5Dy8hfZA17o"
-        },
-        {
-          "videoId": "i6_MqzDBBzI",
-          "titulo": "AO VIVO: ŽOK UB X PORTO | VÔLEI EUROPEU FEMININO",
-          "thumbnail": "https://i.ytimg.com/vi/i6_MqzDBBzI/hqdefault.jpg?v=6b0ddcdb",
-          "horarioAgendadoUTC": "2026-12-01T16:50:00Z",
-          "horarioBrasilia": "01/12, 13:50",
-          "link": "https://www.youtube.com/watch?v=i6_MqzDBBzI"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
@@ -212,23 +229,15 @@
       "canalId": "UCfi9IhipFGSa0eD_EA8JHrA",
       "nome": "Canal GoLBrasil ",
       "logo": "https://yt3.ggpht.com/jH0azzxNbxmjDmzpzqV94Rnq0l3VUzxNinwPx4MqjEOTfkqbiCIxm-M0CQogVux0Z9_QJzy6=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
+      "totalLives": 1,
       "lives": [
         {
-          "videoId": "PmKReyWjFj4",
-          "titulo": "AO VIVO: LIBERTADORES BEACH SOCCER 2026 I RODADA 03 I LIBERTADORES BEACH SOCCER 2026",
-          "thumbnail": "https://i.ytimg.com/vi/PmKReyWjFj4/hqdefault.jpg?v=6aee4edd",
-          "horarioAgendadoUTC": "2026-12-01T13:00:00Z",
-          "horarioBrasilia": "01/12, 10:00",
-          "link": "https://www.youtube.com/watch?v=PmKReyWjFj4"
-        },
-        {
-          "videoId": "XGxaA_YGf_I",
-          "titulo": "AO VIVO: BRASILEIRO DE FUTSAL I SEMIFINAIS 2026 I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/XGxaA_YGf_I/hqdefault.jpg?v=6b0a44a8",
-          "horarioAgendadoUTC": "2026-12-01T22:00:00Z",
-          "horarioBrasilia": "01/12, 19:00",
-          "link": "https://www.youtube.com/watch?v=XGxaA_YGf_I"
+          "videoId": "1M2X-zvM8cg",
+          "titulo": "AO VIVO: DUNDEE X CELTIC I LIGA DA ESCÓCIA I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/1M2X-zvM8cg/hqdefault.jpg?v=6b0f4b82",
+          "horarioAgendadoUTC": "2026-12-02T19:45:00Z",
+          "horarioBrasilia": "02/12, 16:45",
+          "link": "https://www.youtube.com/watch?v=1M2X-zvM8cg"
         }
       ],
       "erro": null
