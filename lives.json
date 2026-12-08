@@ -1,44 +1,60 @@
 {
-  "geradoEm": "2026-12-07T09:58:22.437Z",
-  "data": "2026-12-07",
+  "geradoEm": "2026-12-08T09:58:17.680Z",
+  "data": "2026-12-08",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "nome": "CazéTV",
       "logo": "https://yt3.ggpht.com/Zm3t3pgNIYY1HgkWYaWmU3E--oljMiWqX_2Ig4zkxziTkP3VOR9TGUmgJAPu7XrhP06ebxDg=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 4,
+      "totalLives": 6,
       "lives": [
         {
-          "videoId": "n_xPVkQt56U",
-          "titulo": "AO VIVO: BRASIL X ITÁLIA | COPA DO MUNDO SUB-17 2026 | QUARTAS DE FINAL",
-          "thumbnail": "https://i.ytimg.com/vi/n_xPVkQt56U/hqdefault.jpg?v=6b1624a2",
-          "horarioAgendadoUTC": "2026-12-07T13:00:00Z",
-          "horarioBrasilia": "07/12, 10:00",
-          "link": "https://www.youtube.com/watch?v=n_xPVkQt56U"
+          "videoId": "_-oSqbqoHpU",
+          "titulo": "REPRISE: PALMEIRAS X PORTO | COPA DO MUNDO DE CLUBES FIFA 2025 | FASE DE GRUPOS",
+          "thumbnail": "https://i.ytimg.com/vi/_-oSqbqoHpU/hqdefault.jpg?v=6b17671c",
+          "horarioAgendadoUTC": "2026-12-08T11:30:00Z",
+          "horarioBrasilia": "08/12, 08:30",
+          "link": "https://www.youtube.com/watch?v=_-oSqbqoHpU"
         },
         {
-          "videoId": "fmoxatlDYNA",
-          "titulo": "AO VIVO: AEROPORCO | EMBARQUE DO PALMEIRAS PARA O MUNDIAL DE CLUBES",
-          "thumbnail": "https://i.ytimg.com/vi/fmoxatlDYNA/hqdefault.jpg?v=6b1625c9",
-          "horarioAgendadoUTC": "2026-12-07T15:00:00Z",
-          "horarioBrasilia": "07/12, 12:00",
-          "link": "https://www.youtube.com/watch?v=fmoxatlDYNA"
+          "videoId": "S2ZyzwC_InY",
+          "titulo": "REPRISE: PALMEIRAS X AL AHLY | COPA DO MUNDO DE CLUBES FIFA 2025 | FASE DE GRUPOS",
+          "thumbnail": "https://i.ytimg.com/vi/S2ZyzwC_InY/hqdefault.jpg?v=6b1767b0",
+          "horarioAgendadoUTC": "2026-12-08T13:10:00Z",
+          "horarioBrasilia": "08/12, 10:10",
+          "link": "https://www.youtube.com/watch?v=S2ZyzwC_InY"
         },
         {
-          "videoId": "Wm3P1fRGvDM",
-          "titulo": "AO VIVO: ESPANHA X ARGENTINA | COPA DO MUNDO SUB-17 2026 | QUARTAS DE FINAL",
-          "thumbnail": "https://i.ytimg.com/vi/Wm3P1fRGvDM/hqdefault.jpg?v=6b1624f6",
-          "horarioAgendadoUTC": "2026-12-07T16:00:00Z",
-          "horarioBrasilia": "07/12, 13:00",
-          "link": "https://www.youtube.com/watch?v=Wm3P1fRGvDM"
+          "videoId": "QacfnPDapEE",
+          "titulo": "REPRISE: INTER MIAMI X PALMEIRAS | COPA DO MUNDO DE CLUBES FIFA 2025 | FASE DE GRUPOS",
+          "thumbnail": "https://i.ytimg.com/vi/QacfnPDapEE/hqdefault.jpg?v=6b176a85",
+          "horarioAgendadoUTC": "2026-12-08T14:50:00Z",
+          "horarioBrasilia": "08/12, 11:50",
+          "link": "https://www.youtube.com/watch?v=QacfnPDapEE"
         },
         {
-          "videoId": "P0d18ewyL34",
-          "titulo": "AO VIVO: SEVILLA X MÁLAGA | LALIGA 26/27 | 15ª RODADA",
-          "thumbnail": "https://i.ytimg.com/vi/P0d18ewyL34/hqdefault.jpg?v=6b1210b4",
-          "horarioAgendadoUTC": "2026-12-07T19:20:00Z",
-          "horarioBrasilia": "07/12, 16:20",
-          "link": "https://www.youtube.com/watch?v=P0d18ewyL34"
+          "videoId": "SZn53do91SQ",
+          "titulo": "REPRISE: PALMEIRAS X BOTAFOGO | COPA DO MUNDO DE CLUBES FIFA 2025",
+          "thumbnail": "https://i.ytimg.com/vi/SZn53do91SQ/hqdefault.jpg?v=6b1768bd",
+          "horarioAgendadoUTC": "2026-12-08T16:55:00Z",
+          "horarioBrasilia": "08/12, 13:55",
+          "link": "https://www.youtube.com/watch?v=SZn53do91SQ"
+        },
+        {
+          "videoId": "GCwximg4H_s",
+          "titulo": "REPRISE: PALMEIRAS X CHELSEA | COPA DO MUNDO DE CLUBES FIFA 2025 | QUARTAS DE FINAL",
+          "thumbnail": "https://i.ytimg.com/vi/GCwximg4H_s/hqdefault.jpg?v=6b1769e2",
+          "horarioAgendadoUTC": "2026-12-08T19:05:00Z",
+          "horarioBrasilia": "08/12, 16:05",
+          "link": "https://www.youtube.com/watch?v=GCwximg4H_s"
+        },
+        {
+          "videoId": "ILzmyXr_alw",
+          "titulo": "AO VIVO: FLAMENGO X FERROVIÁRIA | COPINHA F 2026 | SEMIFINAL",
+          "thumbnail": "https://i.ytimg.com/vi/ILzmyXr_alw/hqdefault.jpg?v=6b170954",
+          "horarioAgendadoUTC": "2026-12-08T23:30:00Z",
+          "horarioBrasilia": "08/12, 20:30",
+          "link": "https://www.youtube.com/watch?v=ILzmyXr_alw"
         }
       ],
       "erro": null
@@ -47,23 +63,119 @@
       "canalId": "UCgCKagVhzGnZcuP9bSMgMCg",
       "nome": "ge tv",
       "logo": "https://yt3.ggpht.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
+      "totalLives": 14,
       "lives": [
         {
-          "videoId": "JI7f5breSoM",
-          "titulo": "PALMEIRAS, 13 FINAIS: A TRAJETÓRIA DO TÍTULO DE 2022 | 51 HORAS DE PALMEIRAS | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/JI7f5breSoM/hqdefault.jpg?v=6b15dbe0",
-          "horarioAgendadoUTC": "2026-12-07T11:00:00Z",
-          "horarioBrasilia": "07/12, 08:00",
-          "link": "https://www.youtube.com/watch?v=JI7f5breSoM"
+          "videoId": "sBOjX8eM8Zs",
+          "titulo": "AO VIVO! PRIMEIRA DESCIDA RECEBE LÉO ORTIZ PARA DEBATE SOBRE A TEMPORADA DA NFL! #podcast | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/sBOjX8eM8Zs/hqdefault.jpg?v=6b170b4e",
+          "horarioAgendadoUTC": "2026-12-08T14:00:00Z",
+          "horarioBrasilia": "08/12, 11:00",
+          "link": "https://www.youtube.com/watch?v=sBOjX8eM8Zs"
         },
         {
-          "videoId": "PzSgEyZX5QU",
-          "titulo": "AO VIVO: BRASIL X POLÔNIA |  FUTSAL | LEGENDS GAME | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/PzSgEyZX5QU/hqdefault.jpg?v=6b13fb76",
-          "horarioAgendadoUTC": "2026-12-07T23:00:00Z",
-          "horarioBrasilia": "07/12, 20:00",
-          "link": "https://www.youtube.com/watch?v=PzSgEyZX5QU"
+          "videoId": "M0Y8AUnXMi8",
+          "titulo": "AO VIVO: PALMEIRAS EM BUSCA DO MUNDIAL! TUDO SOBRE A ESTREIA CONTRA O TOLUCA | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/M0Y8AUnXMi8/hqdefault.jpg?v=6b171b59",
+          "horarioAgendadoUTC": "2026-12-08T14:00:00Z",
+          "horarioBrasilia": "08/12, 11:00",
+          "link": "https://www.youtube.com/watch?v=M0Y8AUnXMi8"
+        },
+        {
+          "videoId": "7kqdvt2FEHk",
+          "titulo": "REINVENÇÃO DO PALMEIRAS | SÉRIE DOCUMENTAL | 51 HORAS DE PALMEIRAS | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/7kqdvt2FEHk/hqdefault.jpg?v=6b171e53",
+          "horarioAgendadoUTC": "2026-12-08T16:00:00Z",
+          "horarioBrasilia": "08/12, 13:00",
+          "link": "https://www.youtube.com/watch?v=7kqdvt2FEHk"
+        },
+        {
+          "videoId": "rNg6aNnJTHo",
+          "titulo": "AO VIVO! NA PONTA DOS DEDOS ANALISA VITÓRIA DE MAX VERSTAPPEN ENCERRANDO O ANO! #podcast | ge.globo",
+          "thumbnail": "https://i.ytimg.com/vi/rNg6aNnJTHo/hqdefault.jpg?v=6b16d02b",
+          "horarioAgendadoUTC": "2026-12-08T17:00:00Z",
+          "horarioBrasilia": "08/12, 14:00",
+          "link": "https://www.youtube.com/watch?v=rNg6aNnJTHo"
+        },
+        {
+          "videoId": "mmTYymhqKjg",
+          "titulo": "AO VIVO! PALMEIRAS X TOLUCA: TUDO SOBRE A ESTREIA DO VERDÃO NO MUNDIAL | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/mmTYymhqKjg/hqdefault.jpg?v=6b171fbe",
+          "horarioAgendadoUTC": "2026-12-08T18:00:00Z",
+          "horarioBrasilia": "08/12, 15:00",
+          "link": "https://www.youtube.com/watch?v=mmTYymhqKjg"
+        },
+        {
+          "videoId": "xLDjm6CWdmI",
+          "titulo": "SURFE AO VIVO: ÚLTIMA ETAPA DA WSL 2026 EM PIPELINE! | DIA 1 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/xLDjm6CWdmI/hqdefault.jpg?v=6b16c8f3",
+          "horarioAgendadoUTC": "2026-12-08T18:00:00Z",
+          "horarioBrasilia": "08/12, 15:00",
+          "link": "https://www.youtube.com/watch?v=xLDjm6CWdmI"
+        },
+        {
+          "videoId": "iHzw-5nzGyQ",
+          "titulo": "AO VIVO: CAROL GATTAZ E RICARDINHO NO LEVANTOU, CORTOU! + SESI-BAURU X AL AHLY SC | VÔLEI | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/iHzw-5nzGyQ/hqdefault.jpg?v=6b16b5a8",
+          "horarioAgendadoUTC": "2026-12-08T19:30:00Z",
+          "horarioBrasilia": "08/12, 16:30",
+          "link": "https://www.youtube.com/watch?v=iHzw-5nzGyQ"
+        },
+        {
+          "videoId": "wcSMZUdGuaA",
+          "titulo": "AO VIVO: SESI-BAURU X AL AHLY SC | MUNDIAL DE CLUBES FEMININO 2026 | FASE DE GRUPOS | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/wcSMZUdGuaA/hqdefault.jpg?v=6b168dc6",
+          "horarioAgendadoUTC": "2026-12-08T19:30:00Z",
+          "horarioBrasilia": "08/12, 16:30",
+          "link": "https://www.youtube.com/watch?v=wcSMZUdGuaA"
+        },
+        {
+          "videoId": "E6K6Pf1HLlQ",
+          "titulo": "PALMEIRAS CAMPEÃO BRASILEIRO DE 2023! OS JOGOS QUE MARCARAM O TÍTULO | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/E6K6Pf1HLlQ/hqdefault.jpg?v=6b172475",
+          "horarioAgendadoUTC": "2026-12-08T20:00:00Z",
+          "horarioBrasilia": "08/12, 17:00",
+          "link": "https://www.youtube.com/watch?v=E6K6Pf1HLlQ"
+        },
+        {
+          "videoId": "xMNFoXZv7pc",
+          "titulo": "AO VIVO: GUARULHOS X NORDE VÔLEI | SUPERLIGA MASCULINA DE VÔLEI 2026/27 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/xMNFoXZv7pc/hqdefault.jpg?v=6b16c6bc",
+          "horarioAgendadoUTC": "2026-12-08T21:00:00Z",
+          "horarioBrasilia": "08/12, 18:00",
+          "link": "https://www.youtube.com/watch?v=xMNFoXZv7pc"
+        },
+        {
+          "videoId": "lxwxdaDC88E",
+          "titulo": "AO VIVO: MACKENZIE X PINHEIROS | SUPERLIGA FEMININA DE VÔLEI 2026/27 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/lxwxdaDC88E/hqdefault.jpg?v=6b16e165",
+          "horarioAgendadoUTC": "2026-12-08T21:15:00Z",
+          "horarioBrasilia": "08/12, 18:15",
+          "link": "https://www.youtube.com/watch?v=lxwxdaDC88E"
+        },
+        {
+          "videoId": "0Dtwafa0Rr4",
+          "titulo": "AO VIVO: OSASCO X CLUB ALIANZA LIMA | MUNDIAL DE CLUBES FEMININO 2026 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/0Dtwafa0Rr4/hqdefault.jpg?v=6b16b202",
+          "horarioAgendadoUTC": "2026-12-08T23:00:00Z",
+          "horarioBrasilia": "08/12, 20:00",
+          "link": "https://www.youtube.com/watch?v=0Dtwafa0Rr4"
+        },
+        {
+          "videoId": "ZNgAqkjwYes",
+          "titulo": "AO VIVO! PALMEIRAS X TOLUCA NO MUNDIAL; MERCADO DA BOLA ESQUENTA! | Denilson show | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/ZNgAqkjwYes/hqdefault.jpg?v=6b1731ac",
+          "horarioAgendadoUTC": "2026-12-08T23:30:00Z",
+          "horarioBrasilia": "08/12, 20:30",
+          "link": "https://www.youtube.com/watch?v=ZNgAqkjwYes"
+        },
+        {
+          "videoId": "nouWm_wF8RM",
+          "titulo": "PALMEIRAS NA LIBERTADORES 2026! RELEMBRE A TRAJETÓRIA DO TETRA! | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/nouWm_wF8RM/hqdefault.jpg?v=6b172615",
+          "horarioAgendadoUTC": "2026-12-09T01:30:00Z",
+          "horarioBrasilia": "08/12, 22:30",
+          "link": "https://www.youtube.com/watch?v=nouWm_wF8RM"
         }
       ],
       "erro": null
@@ -72,33 +184,66 @@
       "canalId": "UCs-6sCz2LJm1PrWQN4ErsPw",
       "nome": "TNT Sports Brasil",
       "logo": "https://yt3.ggpht.com/VQ2IGEcrhMSpuFb3RFDQOsVV9xI0shwQVorL8VLUGUGaV61Va1UMo4iwFOBVfOsrwTTYET22Hdk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 4,
+      "lives": [
+        {
+          "videoId": "dE4mPZ2LNag",
+          "titulo": "AO VIVO: BAYERN DE MUNIQUE X SLAVIA PRAGA - YOUTH LEAGUE 2026/2027 COM IMAGENS",
+          "thumbnail": "https://i.ytimg.com/vi/dE4mPZ2LNag/hqdefault.jpg?v=6b170b6b",
+          "horarioAgendadoUTC": "2026-12-08T14:50:00Z",
+          "horarioBrasilia": "08/12, 11:50",
+          "link": "https://www.youtube.com/watch?v=dE4mPZ2LNag"
+        },
+        {
+          "videoId": "0DJpMwZTMLg",
+          "titulo": "AO VIVO: DIA DE BARCELONA X MANCHESTER CITY E OUTROS JOGAÇOS NA TERÇA DE CHAMPIONS LEAGUE!",
+          "thumbnail": "https://i.ytimg.com/vi/0DJpMwZTMLg/hqdefault.jpg?v=6b16dedd",
+          "horarioAgendadoUTC": "2026-12-08T16:30:00Z",
+          "horarioBrasilia": "08/12, 13:30",
+          "link": "https://www.youtube.com/watch?v=0DJpMwZTMLg"
+        },
+        {
+          "videoId": "L_rADa7pM2Y",
+          "titulo": "ASTON VILLA X PSG | AO VIVO E COM IMAGENS | FASE DE LIGA | RODADA 6 | CHAMPIONS LEAGUE 2026/27",
+          "thumbnail": "https://i.ytimg.com/vi/L_rADa7pM2Y/hqdefault.jpg?v=6b08b9bf",
+          "horarioAgendadoUTC": "2026-12-08T18:15:00Z",
+          "horarioBrasilia": "08/12, 15:15",
+          "link": "https://www.youtube.com/watch?v=L_rADa7pM2Y"
+        },
+        {
+          "videoId": "egrUWGfTEbc",
+          "titulo": "NARRAÇÃO AO VIVO: BARCELONA X MANCHESTER CITY | CHAMPIONS LEAGUE 2026/27",
+          "thumbnail": "https://i.ytimg.com/vi/egrUWGfTEbc/hqdefault.jpg?v=6b170005",
+          "horarioAgendadoUTC": "2026-12-08T20:00:00Z",
+          "horarioBrasilia": "08/12, 17:00",
+          "link": "https://www.youtube.com/watch?v=egrUWGfTEbc"
+        }
+      ],
       "erro": null
     },
     {
       "canalId": "UCw5-xj3AKqEizC7MvHaIPqA",
       "nome": "ESPN Brasil",
       "logo": "https://yt3.ggpht.com/atSFp-_qcwnDISOTP77d1_noGzZ0fQ-ogLumFMNzdDJVWbJwueHbDeeSAezGe0gKgf9zmx8YgQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "TS4yRfRCPeU",
-          "titulo": "VENEZIA X SASSUOLO AO VIVO: JOGO DA SERIE A COM IMAGENS E DE GRAÇA | ESPN",
-          "thumbnail": "https://i.ytimg.com/vi/TS4yRfRCPeU/hqdefault.jpg?v=6b11c154",
-          "horarioAgendadoUTC": "2026-12-07T17:25:00Z",
-          "horarioBrasilia": "07/12, 14:25",
-          "link": "https://www.youtube.com/watch?v=TS4yRfRCPeU"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
       "canalId": "UC_oToDrJ6uca7d1dFVBmLtg",
       "nome": "Canal GOAT",
       "logo": "https://yt3.ggpht.com/NtXade9YlBhuNpJu5Tcj-PRXH57GtNbON4e6KgaGhZnuqKPDvrhUGcQl88j7F72BKLAaZ72QEow=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 1,
+      "lives": [
+        {
+          "videoId": "6QTmxYdpbek",
+          "titulo": "RB LEIPZIG X MAINZ 05 | JOGO COMPLETO | BUNDESLIGA",
+          "thumbnail": "https://i.ytimg.com/vi/6QTmxYdpbek/hqdefault.jpg?v=6b169563",
+          "horarioAgendadoUTC": "2026-12-08T17:00:00Z",
+          "horarioBrasilia": "08/12, 14:00",
+          "link": "https://www.youtube.com/watch?v=6QTmxYdpbek"
+        }
+      ],
       "erro": null
     },
     {
@@ -121,56 +266,39 @@
       "canalId": "UCMcc9elPZGpg6eU4i3YaCpA",
       "nome": "SportyNet",
       "logo": "https://yt3.ggpht.com/gljY0R_KSQ6j9HLIgFWayZnekdpxPfCH-aKmm_2OFV5nru3CuGMtPTL8cG0qliPcM65gtTPb=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "rgfpRpMq0Q8",
-          "titulo": "FIORENTINA X CAGLARI: AO VIVO E COM IMAGENS | RODADA 14 | SERIE A",
-          "thumbnail": "https://i.ytimg.com/vi/rgfpRpMq0Q8/hqdefault.jpg?v=6b0e2ba7",
-          "horarioAgendadoUTC": "2026-12-07T19:15:00Z",
-          "horarioBrasilia": "07/12, 16:15",
-          "link": "https://www.youtube.com/watch?v=rgfpRpMq0Q8"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
       "canalId": "UC3KHYFWeB0WimMBfm3NEahQ",
       "nome": "UOL Esporte",
       "logo": "https://yt3.ggpht.com/WnRMVUq4sj-Q1bAp8yz9y7WqUzqcbSZYQMkeMlHF1Kdv0fa39fw1zf3ylt1cil-ntjuL-s21TA=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 4,
+      "totalLives": 3,
       "lives": [
         {
-          "videoId": "t2RlL7H-5tA",
-          "titulo": "POSSE DE BOLA AO VIVO COM MAURO CEZAR, ARNALDO, TIRONI, JUCA KFOURI, TRAJANO E LAVIERI",
-          "thumbnail": "https://i.ytimg.com/vi/t2RlL7H-5tA/hqdefault.jpg?v=6b09efd1",
-          "horarioAgendadoUTC": "2026-12-07T11:30:00Z",
-          "horarioBrasilia": "07/12, 08:30",
-          "link": "https://www.youtube.com/watch?v=t2RlL7H-5tA"
+          "videoId": "EBGeq5Wc8yY",
+          "titulo": "UOL NEWS ESPORTE | 8 DE DEZEMBRO",
+          "thumbnail": "https://i.ytimg.com/vi/EBGeq5Wc8yY/hqdefault.jpg?v=6b09f18c",
+          "horarioAgendadoUTC": "2026-12-08T11:30:00Z",
+          "horarioBrasilia": "08/12, 08:30",
+          "link": "https://www.youtube.com/watch?v=EBGeq5Wc8yY"
         },
         {
-          "videoId": "-Cn22vh7jNY",
-          "titulo": "DE PRIMEIRA | 7 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/-Cn22vh7jNY/hqdefault.jpg?v=6b09cd62",
-          "horarioAgendadoUTC": "2026-12-07T16:30:00Z",
-          "horarioBrasilia": "07/12, 13:30",
-          "link": "https://www.youtube.com/watch?v=-Cn22vh7jNY"
+          "videoId": "V-VXjBIgz3A",
+          "titulo": "DE PRIMEIRA | 8 DE DEZEMBRO",
+          "thumbnail": "https://i.ytimg.com/vi/V-VXjBIgz3A/hqdefault.jpg?v=6b09cf64",
+          "horarioAgendadoUTC": "2026-12-08T16:30:00Z",
+          "horarioBrasilia": "08/12, 13:30",
+          "link": "https://www.youtube.com/watch?v=V-VXjBIgz3A"
         },
         {
-          "videoId": "GknMgF3JA9A",
-          "titulo": "FIM DE PAPO | 7 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/GknMgF3JA9A/hqdefault.jpg?v=6b09f69d",
-          "horarioAgendadoUTC": "2026-12-07T21:00:00Z",
-          "horarioBrasilia": "07/12, 18:00",
-          "link": "https://www.youtube.com/watch?v=GknMgF3JA9A"
-        },
-        {
-          "videoId": "O7ODRrAu7o8",
-          "titulo": "POLE POSITION | 7 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/O7ODRrAu7o8/hqdefault.jpg?v=6b09f3f9",
-          "horarioAgendadoUTC": "2026-12-07T23:00:00Z",
-          "horarioBrasilia": "07/12, 20:00",
-          "link": "https://www.youtube.com/watch?v=O7ODRrAu7o8"
+          "videoId": "uEYibEcbWig",
+          "titulo": "CARTÃO VERMELHO | 8 DE DEZEMBRO",
+          "thumbnail": "https://i.ytimg.com/vi/uEYibEcbWig/hqdefault.jpg?v=6b09f8e0",
+          "horarioAgendadoUTC": "2026-12-08T21:00:00Z",
+          "horarioBrasilia": "08/12, 18:00",
+          "link": "https://www.youtube.com/watch?v=uEYibEcbWig"
         }
       ],
       "erro": null
@@ -179,23 +307,15 @@
       "canalId": "UCH-BU-Os3JSo2L8lBQxE8KA",
       "nome": "Xsports",
       "logo": "https://yt3.ggpht.com/CTQyaT5nUAWjH0Vb-WIOrecZ3f4mAlS1N4niAFtIAX-g8gpTxITlkOY-dnRyh3th_1HxJ7KE=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
+      "totalLives": 1,
       "lives": [
         {
-          "videoId": "ZW5qkzBtfts",
-          "titulo": "AO VIVO: BRASIL X POLÔNIA | JOGO DAS LENDAS FUTSAL",
-          "thumbnail": "https://i.ytimg.com/vi/ZW5qkzBtfts/hqdefault.jpg?v=6b148561",
-          "horarioAgendadoUTC": "2026-12-07T22:50:00Z",
-          "horarioBrasilia": "07/12, 19:50",
-          "link": "https://www.youtube.com/watch?v=ZW5qkzBtfts"
-        },
-        {
-          "videoId": "bILBLRP2YC4",
-          "titulo": "AO VIVO: PALMEIRAS CAMPEÃO DA COPA DO BRASIL E DE OLHO NO PSG | RODADA XSPORTS",
-          "thumbnail": "https://i.ytimg.com/vi/bILBLRP2YC4/hqdefault.jpg?v=6b14d06d",
-          "horarioAgendadoUTC": "2026-12-08T00:45:00Z",
-          "horarioBrasilia": "07/12, 21:45",
-          "link": "https://www.youtube.com/watch?v=bILBLRP2YC4"
+          "videoId": "KmZp-n68PN8",
+          "titulo": "AO VIVO: GALATASARAY X PANATHINAIKOS | CHAMPIONS LEAGUE DE VÔLEI MASCULINO",
+          "thumbnail": "https://i.ytimg.com/vi/KmZp-n68PN8/hqdefault.jpg?v=6b149137",
+          "horarioAgendadoUTC": "2026-12-08T16:45:00Z",
+          "horarioBrasilia": "08/12, 13:45",
+          "link": "https://www.youtube.com/watch?v=KmZp-n68PN8"
         }
       ],
       "erro": null
@@ -215,12 +335,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "Tzf4-O-W1pI",
-          "titulo": "AO VIVO: HIBERNIAN X RANGERS I LIGA DA ESCÓCIA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/Tzf4-O-W1pI/hqdefault.jpg?v=6b1498bb",
-          "horarioAgendadoUTC": "2026-12-07T20:00:00Z",
-          "horarioBrasilia": "07/12, 17:00",
-          "link": "https://www.youtube.com/watch?v=Tzf4-O-W1pI"
+          "videoId": "qPDAmrXz4tE",
+          "titulo": "AO VIVO: UNIVERSITÁRIO X ALIANZA LIMA I FINAL I IDA I CAMPEONATO PERUANO I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/qPDAmrXz4tE/hqdefault.jpg?v=6b16aeb4",
+          "horarioAgendadoUTC": "2026-12-08T23:00:00Z",
+          "horarioBrasilia": "08/12, 20:00",
+          "link": "https://www.youtube.com/watch?v=qPDAmrXz4tE"
         }
       ],
       "erro": null
