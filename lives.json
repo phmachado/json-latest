@@ -1,20 +1,44 @@
 {
-  "geradoEm": "2026-12-14T09:58:17.262Z",
-  "data": "2026-12-14",
+  "geradoEm": "2026-12-15T09:58:18.277Z",
+  "data": "2026-12-15",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "nome": "CazéTV",
       "logo": "https://yt3.ggpht.com/Zm3t3pgNIYY1HgkWYaWmU3E--oljMiWqX_2Ig4zkxziTkP3VOR9TGUmgJAPu7XrhP06ebxDg=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
+      "totalLives": 4,
       "lives": [
         {
-          "videoId": "iHmlQw2RGMU",
-          "titulo": "AO VIVO: JUVENTUS X MONZA | SÉRIE A ITALIANA 26/27 | 15ª RODADA",
-          "thumbnail": "https://i.ytimg.com/vi/iHmlQw2RGMU/hqdefault.jpg?v=6b1af0f1",
-          "horarioAgendadoUTC": "2026-12-14T19:15:00Z",
-          "horarioBrasilia": "14/12, 16:15",
-          "link": "https://www.youtube.com/watch?v=iHmlQw2RGMU"
+          "videoId": "jL4V9y9_KF0",
+          "titulo": "VEJA COMO FOI A VITÓRIA DO PALMEIRAS NA ESTREIA DO MUNDIAL DE CLUBES 2026",
+          "thumbnail": "https://i.ytimg.com/vi/jL4V9y9_KF0/hqdefault.jpg?v=6b205bae",
+          "horarioAgendadoUTC": "2026-12-15T16:40:00Z",
+          "horarioBrasilia": "15/12, 13:40",
+          "link": "https://www.youtube.com/watch?v=jL4V9y9_KF0"
+        },
+        {
+          "videoId": "ocGrmKQC7P4",
+          "titulo": "VEJA COMO FOI A VITÓRIA DO MÔNACO CONTRA O PARIS SAINT-GERMAIN PELA LIGUE 1 26/27",
+          "thumbnail": "https://i.ytimg.com/vi/ocGrmKQC7P4/hqdefault.jpg?v=6b205c0f",
+          "horarioAgendadoUTC": "2026-12-15T18:20:00Z",
+          "horarioBrasilia": "15/12, 15:20",
+          "link": "https://www.youtube.com/watch?v=ocGrmKQC7P4"
+        },
+        {
+          "videoId": "1ggV38It8XU",
+          "titulo": "VEJA COMO FOI A CLASSIFICAÇÃO DO MAMELODI SUNDOWNS PARA A FINAL DO MUNDIAL CONTRA O PALMEIRAS",
+          "thumbnail": "https://i.ytimg.com/vi/1ggV38It8XU/hqdefault.jpg?v=6b205cb9",
+          "horarioAgendadoUTC": "2026-12-15T20:00:00Z",
+          "horarioBrasilia": "15/12, 17:00",
+          "link": "https://www.youtube.com/watch?v=1ggV38It8XU"
+        },
+        {
+          "videoId": "juTJkRyvPPA",
+          "titulo": "REVEJA COMO FOI A VITÓRIA DO PSG DIANTE DO PARIS FC NA LIGUE 1 26/27",
+          "thumbnail": "https://i.ytimg.com/vi/juTJkRyvPPA/hqdefault.jpg?v=6b205e06",
+          "horarioAgendadoUTC": "2026-12-16T00:04:00Z",
+          "horarioBrasilia": "15/12, 21:04",
+          "link": "https://www.youtube.com/watch?v=juTJkRyvPPA"
         }
       ],
       "erro": null
@@ -23,31 +47,23 @@
       "canalId": "UCgCKagVhzGnZcuP9bSMgMCg",
       "nome": "ge tv",
       "logo": "https://yt3.ggpht.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 3,
+      "totalLives": 2,
       "lives": [
         {
-          "videoId": "99PmRYbOGPs",
-          "titulo": "REPRISE: PINHEIROS X MINAS | VÔLEI | SUPERLIGA FEMININA 2026/27 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/99PmRYbOGPs/hqdefault.jpg?v=6b1fbbbc",
-          "horarioAgendadoUTC": "2026-12-14T18:00:00Z",
-          "horarioBrasilia": "14/12, 15:00",
-          "link": "https://www.youtube.com/watch?v=99PmRYbOGPs"
+          "videoId": "we8stAXUk3U",
+          "titulo": "AO VIVO! PRIMEIRA DESCIDA ANALISA SEMANA 14 DA TEMPORADA REGULAR DA NFL! #podcast | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/we8stAXUk3U/hqdefault.jpg?v=6b20197a",
+          "horarioAgendadoUTC": "2026-12-15T14:00:00Z",
+          "horarioBrasilia": "15/12, 11:00",
+          "link": "https://www.youtube.com/watch?v=we8stAXUk3U"
         },
         {
-          "videoId": "_G-LSdVYhB4",
-          "titulo": "AO VIVO: RICARDINHO E CAROL GATTAZ NO LEVANTOU, CORTOU! | VÔLEI | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/_G-LSdVYhB4/hqdefault.jpg?v=6b1e7236",
-          "horarioAgendadoUTC": "2026-12-14T20:00:00Z",
-          "horarioBrasilia": "14/12, 17:00",
-          "link": "https://www.youtube.com/watch?v=_G-LSdVYhB4"
-        },
-        {
-          "videoId": "2FBT5svCmzQ",
-          "titulo": "AO VIVO: FLUMINENSE X BRASÍLIA | SUPERLIGA FEMININA DE VÔLEI 2026/27 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/2FBT5svCmzQ/hqdefault.jpg?v=6b19b239",
-          "horarioAgendadoUTC": "2026-12-14T21:15:00Z",
-          "horarioBrasilia": "14/12, 18:15",
-          "link": "https://www.youtube.com/watch?v=2FBT5svCmzQ"
+          "videoId": "RyPv6lfltQU",
+          "titulo": "AO VIVO: CRUZEIRO X SIR SICOMA MONINI PERUGIA I VÔLEI | MUNDIAL DE CLUBES MASCULINO 2026 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/RyPv6lfltQU/hqdefault.jpg?v=6b19ce49",
+          "horarioAgendadoUTC": "2026-12-15T19:00:00Z",
+          "horarioBrasilia": "15/12, 16:00",
+          "link": "https://www.youtube.com/watch?v=RyPv6lfltQU"
         }
       ],
       "erro": null
@@ -56,17 +72,8 @@
       "canalId": "UCs-6sCz2LJm1PrWQN4ErsPw",
       "nome": "TNT Sports Brasil",
       "logo": "https://yt3.ggpht.com/VQ2IGEcrhMSpuFb3RFDQOsVV9xI0shwQVorL8VLUGUGaV61Va1UMo4iwFOBVfOsrwTTYET22Hdk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "ieBMBWw-bQY",
-          "titulo": "AO VIVO: VERDÃO CAI PARA O MAMELODI E NÃO VAI ENFRENTAR O PSG; PAPA É ANUNCIADO PELO FLAMENGO E +",
-          "thumbnail": "https://i.ytimg.com/vi/ieBMBWw-bQY/hqdefault.jpg?v=6b1f48aa",
-          "horarioAgendadoUTC": "2026-12-14T11:30:00Z",
-          "horarioBrasilia": "14/12, 08:30",
-          "link": "https://www.youtube.com/watch?v=ieBMBWw-bQY"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
@@ -81,8 +88,25 @@
       "canalId": "UC_oToDrJ6uca7d1dFVBmLtg",
       "nome": "Canal GOAT",
       "logo": "https://yt3.ggpht.com/NtXade9YlBhuNpJu5Tcj-PRXH57GtNbON4e6KgaGhZnuqKPDvrhUGcQl88j7F72BKLAaZ72QEow=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 2,
+      "lives": [
+        {
+          "videoId": "pCkTa3v4EOc",
+          "titulo": "AL HAZEM X AL QADSIAH | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
+          "thumbnail": "https://i.ytimg.com/vi/pCkTa3v4EOc/hqdefault.jpg?v=6b19908f",
+          "horarioAgendadoUTC": "2026-12-15T14:40:00Z",
+          "horarioBrasilia": "15/12, 11:40",
+          "link": "https://www.youtube.com/watch?v=pCkTa3v4EOc"
+        },
+        {
+          "videoId": "OPY8YDw2-2M",
+          "titulo": "AL AHLI X AL ETTIFAQ | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
+          "thumbnail": "https://i.ytimg.com/vi/OPY8YDw2-2M/hqdefault.jpg?v=6b199248",
+          "horarioAgendadoUTC": "2026-12-15T17:20:00Z",
+          "horarioBrasilia": "15/12, 14:20",
+          "link": "https://www.youtube.com/watch?v=OPY8YDw2-2M"
+        }
+      ],
       "erro": null
     },
     {
@@ -108,12 +132,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "9kNobXAVAS4",
-          "titulo": "ATALANTA X GENOA: AO VIVO E COM IMAGENS | RODADA 15 | SERIE A",
-          "thumbnail": "https://i.ytimg.com/vi/9kNobXAVAS4/hqdefault.jpg?v=6b19f9c5",
-          "horarioAgendadoUTC": "2026-12-14T17:30:00Z",
-          "horarioBrasilia": "14/12, 14:30",
-          "link": "https://www.youtube.com/watch?v=9kNobXAVAS4"
+          "videoId": "_dTf3OO4AiA",
+          "titulo": "BOLOGNA X PALERMO: AO VIVO E COM IMAGENS | OITAVAS DE FINAL | COPA DA ITÁLIA",
+          "thumbnail": "https://i.ytimg.com/vi/_dTf3OO4AiA/hqdefault.jpg?v=6b19fc86",
+          "horarioAgendadoUTC": "2026-12-15T20:00:00Z",
+          "horarioBrasilia": "15/12, 17:00",
+          "link": "https://www.youtube.com/watch?v=_dTf3OO4AiA"
         }
       ],
       "erro": null
@@ -122,39 +146,23 @@
       "canalId": "UC3KHYFWeB0WimMBfm3NEahQ",
       "nome": "UOL Esporte",
       "logo": "https://yt3.ggpht.com/WnRMVUq4sj-Q1bAp8yz9y7WqUzqcbSZYQMkeMlHF1Kdv0fa39fw1zf3ylt1cil-ntjuL-s21TA=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 4,
+      "totalLives": 2,
       "lives": [
         {
-          "videoId": "xXU3b4IFXPo",
-          "titulo": "POSSE DE BOLA AO VIVO COM MAURO CEZAR, ARNALDO, TIRONI, JUCA KFOURI, TRAJANO E LAVIERI",
-          "thumbnail": "https://i.ytimg.com/vi/xXU3b4IFXPo/hqdefault.jpg?v=6b1c876d",
-          "horarioAgendadoUTC": "2026-12-14T11:30:00Z",
-          "horarioBrasilia": "14/12, 08:30",
-          "link": "https://www.youtube.com/watch?v=xXU3b4IFXPo"
+          "videoId": "NLr6aNmhNgA",
+          "titulo": "UOL NEWS ESPORTE | 15 DE OUTUBRO",
+          "thumbnail": "https://i.ytimg.com/vi/NLr6aNmhNgA/hqdefault.jpg?v=6b1c890c",
+          "horarioAgendadoUTC": "2026-12-15T11:30:00Z",
+          "horarioBrasilia": "15/12, 08:30",
+          "link": "https://www.youtube.com/watch?v=NLr6aNmhNgA"
         },
         {
-          "videoId": "qk3VgeevsLg",
-          "titulo": "DE PRIMEIRA | 14 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/qk3VgeevsLg/hqdefault.jpg?v=6b1c8aee",
-          "horarioAgendadoUTC": "2026-12-14T16:30:00Z",
-          "horarioBrasilia": "14/12, 13:30",
-          "link": "https://www.youtube.com/watch?v=qk3VgeevsLg"
-        },
-        {
-          "videoId": "Ra2D4GIxzLw",
-          "titulo": "JARARACA'S O PODCAST | 14 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/Ra2D4GIxzLw/hqdefault.jpg?v=6b1c93e0",
-          "horarioAgendadoUTC": "2026-12-14T21:00:00Z",
-          "horarioBrasilia": "14/12, 18:00",
-          "link": "https://www.youtube.com/watch?v=Ra2D4GIxzLw"
-        },
-        {
-          "videoId": "A_iGKj_n4tg",
-          "titulo": "FIM DE PAPO | 14 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/A_iGKj_n4tg/hqdefault.jpg?v=6b1c8fa0",
-          "horarioAgendadoUTC": "2026-12-14T21:00:00Z",
-          "horarioBrasilia": "14/12, 18:00",
-          "link": "https://www.youtube.com/watch?v=A_iGKj_n4tg"
+          "videoId": "HomQBA6PaEM",
+          "titulo": "DE PRIMEIRA | 15 DE DEZEMBRO",
+          "thumbnail": "https://i.ytimg.com/vi/HomQBA6PaEM/hqdefault.jpg?v=6b1c8b7b",
+          "horarioAgendadoUTC": "2026-12-15T16:30:00Z",
+          "horarioBrasilia": "15/12, 13:30",
+          "link": "https://www.youtube.com/watch?v=HomQBA6PaEM"
         }
       ],
       "erro": null
@@ -163,17 +171,8 @@
       "canalId": "UCH-BU-Os3JSo2L8lBQxE8KA",
       "nome": "Xsports",
       "logo": "https://yt3.ggpht.com/CTQyaT5nUAWjH0Vb-WIOrecZ3f4mAlS1N4niAFtIAX-g8gpTxITlkOY-dnRyh3th_1HxJ7KE=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "19DYl3OPrOY",
-          "titulo": "AO VIVO: PALMEIRAS ELIMINADO E MERCADO DA BOLA | RODADA XSPORTS",
-          "thumbnail": "https://i.ytimg.com/vi/19DYl3OPrOY/hqdefault.jpg?v=6b1f1699",
-          "horarioAgendadoUTC": "2026-12-14T23:00:00Z",
-          "horarioBrasilia": "14/12, 20:00",
-          "link": "https://www.youtube.com/watch?v=19DYl3OPrOY"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
@@ -191,28 +190,28 @@
       "totalLives": 3,
       "lives": [
         {
-          "videoId": "7NLt0RaMR1E",
-          "titulo": "TEPLICE X SPARTA PRAGA I LIGA CHECA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/7NLt0RaMR1E/hqdefault.jpg?v=6b1f22f5",
-          "horarioAgendadoUTC": "2026-12-14T18:00:00Z",
-          "horarioBrasilia": "14/12, 15:00",
-          "link": "https://www.youtube.com/watch?v=7NLt0RaMR1E"
+          "videoId": "Ze826FozWGY",
+          "titulo": "BRASIL X INDONÉSIA I AFEGANISTÃO X JAPÃO I COPA DAS NAÇÕES DE FUTSAL 2026 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/Ze826FozWGY/hqdefault.jpg?v=6b201f8b",
+          "horarioAgendadoUTC": "2026-12-15T13:20:00Z",
+          "horarioBrasilia": "15/12, 10:20",
+          "link": "https://www.youtube.com/watch?v=Ze826FozWGY"
         },
         {
-          "videoId": "N8LBvCQXh9Y",
-          "titulo": "AO VIVO: SPORT X CRB-AL I COPA MARIA BONITA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/N8LBvCQXh9Y/hqdefault.jpg?v=6b1bea0f",
-          "horarioAgendadoUTC": "2026-12-14T18:45:00Z",
-          "horarioBrasilia": "14/12, 15:45",
-          "link": "https://www.youtube.com/watch?v=N8LBvCQXh9Y"
+          "videoId": "AfuAgIUUQlk",
+          "titulo": "BARCELONA X JAÉN I LIGA ESPANHOLA DE FUTSAL I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/AfuAgIUUQlk/hqdefault.jpg?v=6b1f2387",
+          "horarioAgendadoUTC": "2026-12-15T17:30:00Z",
+          "horarioBrasilia": "15/12, 14:30",
+          "link": "https://www.youtube.com/watch?v=AfuAgIUUQlk"
         },
         {
-          "videoId": "LUjyhR3lblY",
-          "titulo": "AO VIVO: CERIMÔNIA DE PREMIAÇÃO DOS MELHORES DO ANO FUTSAL PARANAENSE I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/LUjyhR3lblY/hqdefault.jpg",
-          "horarioAgendadoUTC": "2026-12-14T22:00:00Z",
-          "horarioBrasilia": "14/12, 19:00",
-          "link": "https://www.youtube.com/watch?v=LUjyhR3lblY"
+          "videoId": "T5_Q24zNo0k",
+          "titulo": "AO VIVO: ABC-RN X JUVENTUDE-SE I SAMPAIO CORRÊA X PIRIPIRI-PI I COPA MARIA BONITA PETROBRÁS",
+          "thumbnail": "https://i.ytimg.com/vi/T5_Q24zNo0k/hqdefault.jpg?v=6b1bec72",
+          "horarioAgendadoUTC": "2026-12-15T18:00:00Z",
+          "horarioBrasilia": "15/12, 15:00",
+          "link": "https://www.youtube.com/watch?v=T5_Q24zNo0k"
         }
       ],
       "erro": null
