@@ -1,44 +1,84 @@
 {
-  "geradoEm": "2026-12-18T09:58:23.390Z",
-  "data": "2026-12-18",
+  "geradoEm": "2026-12-19T09:58:23.170Z",
+  "data": "2026-12-19",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "nome": "CazéTV",
       "logo": "https://yt3.ggpht.com/Zm3t3pgNIYY1HgkWYaWmU3E--oljMiWqX_2Ig4zkxziTkP3VOR9TGUmgJAPu7XrhP06ebxDg=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 4,
+      "totalLives": 9,
       "lives": [
         {
-          "videoId": "UQo867iuRa0",
-          "titulo": "AO VIVO: JUDÔ | WORLD JUDO MASTERS | GRAND SLAM DE JUDÔ 2026 | DIA 1",
-          "thumbnail": "https://i.ytimg.com/vi/UQo867iuRa0/hqdefault.jpg?v=6b240858",
-          "horarioAgendadoUTC": "2026-12-18T11:40:00Z",
-          "horarioBrasilia": "18/12, 08:40",
-          "link": "https://www.youtube.com/watch?v=UQo867iuRa0"
+          "videoId": "kAYZ6ZRoFCo",
+          "titulo": "AO VIVO: JUDÔ | WORLD JUDO MASTERS | GRAND SLAM DE JUDÔ 2026 | DIA 2",
+          "thumbnail": "https://i.ytimg.com/vi/kAYZ6ZRoFCo/hqdefault.jpg?v=6b2408e6",
+          "horarioAgendadoUTC": "2026-12-19T11:40:00Z",
+          "horarioBrasilia": "19/12, 08:40",
+          "link": "https://www.youtube.com/watch?v=kAYZ6ZRoFCo"
         },
         {
-          "videoId": "8EMRIN2NtEQ",
-          "titulo": "AO VIVO (SOM AMBIENTE): TÊNIS | FONTES D' AMORIM X DE LA FUENTE | ATP CHALLENGER DE BLUMENAU",
-          "thumbnail": "https://i.ytimg.com/vi/8EMRIN2NtEQ/hqdefault.jpg?v=6b248436",
-          "horarioAgendadoUTC": "2026-12-18T14:00:00Z",
-          "horarioBrasilia": "18/12, 11:00",
-          "link": "https://www.youtube.com/watch?v=8EMRIN2NtEQ"
+          "videoId": "HQxAqGdwdVk",
+          "titulo": "AO VIVO: SEVILLA X RACING CLUB | LALIGA 26/27 | 17ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/HQxAqGdwdVk/hqdefault.jpg?v=6b23c2c4",
+          "horarioAgendadoUTC": "2026-12-19T12:20:00Z",
+          "horarioBrasilia": "19/12, 09:20",
+          "link": "https://www.youtube.com/watch?v=HQxAqGdwdVk"
         },
         {
-          "videoId": "dsJ6fCfLD-4",
-          "titulo": "AO VIVO: BAYERN DE MUNIQUE X WERDER BREMEN | BUNDESLIGA 26/27 | 14ª RODADA",
-          "thumbnail": "https://i.ytimg.com/vi/dsJ6fCfLD-4/hqdefault.jpg?v=6b2413fd",
-          "horarioAgendadoUTC": "2026-12-18T18:45:00Z",
-          "horarioBrasilia": "18/12, 15:45",
-          "link": "https://www.youtube.com/watch?v=dsJ6fCfLD-4"
+          "videoId": "UkFcbMdkhJI",
+          "titulo": "AO VIVO: MANCHESTER CITY X HULL CITY | PREMIER LEAGUE 26/27 | 16ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/UkFcbMdkhJI/hqdefault.jpg?v=6b240968",
+          "horarioAgendadoUTC": "2026-12-19T14:00:00Z",
+          "horarioBrasilia": "19/12, 11:00",
+          "link": "https://www.youtube.com/watch?v=UkFcbMdkhJI"
         },
         {
-          "videoId": "o7BAO1ZytPE",
-          "titulo": "AO VIVO: PSG NO TOPO DO MUNDO, RICHARLISON NO VASCO? E O CITY NA CAZÉTV | QUEM FEZ, FEZ",
-          "thumbnail": "https://i.ytimg.com/vi/o7BAO1ZytPE/hqdefault.jpg?v=6b243755",
-          "horarioAgendadoUTC": "2026-12-18T21:20:00Z",
-          "horarioBrasilia": "18/12, 18:20",
-          "link": "https://www.youtube.com/watch?v=o7BAO1ZytPE"
+          "videoId": "USVoCdqoeY8",
+          "titulo": "AO VIVO: VALENCIA X ESPANYOL | LALIGA 26/27 | 17ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/USVoCdqoeY8/hqdefault.jpg?v=6b23c34b",
+          "horarioAgendadoUTC": "2026-12-19T14:35:00Z",
+          "horarioBrasilia": "19/12, 11:35",
+          "link": "https://www.youtube.com/watch?v=USVoCdqoeY8"
+        },
+        {
+          "videoId": "GWAR429mAzg",
+          "titulo": "AO VIVO: MILAN X COMO | SÉRIE A ITALIANA 26/27 | 16ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/GWAR429mAzg/hqdefault.jpg?v=6b253c93",
+          "horarioAgendadoUTC": "2026-12-19T16:15:00Z",
+          "horarioBrasilia": "19/12, 13:15",
+          "link": "https://www.youtube.com/watch?v=GWAR429mAzg"
+        },
+        {
+          "videoId": "lysrByt-L48",
+          "titulo": "AO VIVO: HANDEBOL | FINAL FOUR DA LIGA NACIONAL 2026 | DISPUTAS DE 3º LUGAR | MASCULINO E FEMININO",
+          "thumbnail": "https://i.ytimg.com/vi/lysrByt-L48/hqdefault.jpg?v=6b2419eb",
+          "horarioAgendadoUTC": "2026-12-19T17:00:00Z",
+          "horarioBrasilia": "19/12, 14:00",
+          "link": "https://www.youtube.com/watch?v=lysrByt-L48"
+        },
+        {
+          "videoId": "-5Y00u1rhSI",
+          "titulo": "AO VIVO: BARCELONA X REAL SOCIEDAD | LALIGA 26/27 | 17ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/-5Y00u1rhSI/hqdefault.jpg?v=6b25622c",
+          "horarioAgendadoUTC": "2026-12-19T19:20:00Z",
+          "horarioBrasilia": "19/12, 16:20",
+          "link": "https://www.youtube.com/watch?v=-5Y00u1rhSI"
+        },
+        {
+          "videoId": "hbCpzQgGQXk",
+          "titulo": "AO VIVO: HANDEBOL | FINAL FOUR DA LIGA NACIONAL 2026 | FINAIS | MASCULINO E FEMININO",
+          "thumbnail": "https://i.ytimg.com/vi/hbCpzQgGQXk/hqdefault.jpg?v=6b24312a",
+          "horarioAgendadoUTC": "2026-12-19T21:00:00Z",
+          "horarioBrasilia": "19/12, 18:00",
+          "link": "https://www.youtube.com/watch?v=hbCpzQgGQXk"
+        },
+        {
+          "videoId": "qJbO3Yui_3Y",
+          "titulo": "AO VIVO: FUTVÔLEI | TAFC - FINAIS INTERNACIONAIS | MASCULINO E FEMININO",
+          "thumbnail": "https://i.ytimg.com/vi/qJbO3Yui_3Y/hqdefault.jpg?v=6b22c2ed",
+          "horarioAgendadoUTC": "2026-12-19T21:50:00Z",
+          "horarioBrasilia": "19/12, 18:50",
+          "link": "https://www.youtube.com/watch?v=qJbO3Yui_3Y"
         }
       ],
       "erro": null
@@ -47,23 +87,15 @@
       "canalId": "UCgCKagVhzGnZcuP9bSMgMCg",
       "nome": "ge tv",
       "logo": "https://yt3.ggpht.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
+      "totalLives": 1,
       "lives": [
         {
-          "videoId": "TMbnpDypV50",
-          "titulo": "CENTRAL DO MERCADO AO VIVO: AS ÚLTIMAS DO VAI E VEM DO FUTEBOL BRASILEIRO  E MUNDIAL| ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/TMbnpDypV50/hqdefault.jpg?v=6b244381",
-          "horarioAgendadoUTC": "2026-12-18T14:00:00Z",
-          "horarioBrasilia": "18/12, 11:00",
-          "link": "https://www.youtube.com/watch?v=TMbnpDypV50"
-        },
-        {
-          "videoId": "n1QiMsp4QLk",
-          "titulo": "AO VIVO: BRASÍLIA X SESI-BAURU | SUPERLIGA FEMININA DE VÔLEI 2026/27 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/n1QiMsp4QLk/hqdefault.jpg?v=6b21ae14",
-          "horarioAgendadoUTC": "2026-12-18T23:30:00Z",
-          "horarioBrasilia": "18/12, 20:30",
-          "link": "https://www.youtube.com/watch?v=n1QiMsp4QLk"
+          "videoId": "vBbtwF1KKAc",
+          "titulo": "AO VIVO: PERUGIA X FOOLAD SIRJAN  | VÔLEI | MUNDIAL DE CLUBES MASCULINO 2026 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/vBbtwF1KKAc/hqdefault.jpg?v=6b259f98",
+          "horarioAgendadoUTC": "2026-12-19T17:20:00Z",
+          "horarioBrasilia": "19/12, 14:20",
+          "link": "https://www.youtube.com/watch?v=vBbtwF1KKAc"
         }
       ],
       "erro": null
@@ -72,57 +104,63 @@
       "canalId": "UCs-6sCz2LJm1PrWQN4ErsPw",
       "nome": "TNT Sports Brasil",
       "logo": "https://yt3.ggpht.com/VQ2IGEcrhMSpuFb3RFDQOsVV9xI0shwQVorL8VLUGUGaV61Va1UMo4iwFOBVfOsrwTTYET22Hdk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "Zhafe0WALo0",
-          "titulo": "AO VIVO: ENDRICK QUER SAIR DO REAL MADRID!; SORTEIO DA LIBERTADORES; ALAN PATRICK NO TIMÃO?",
-          "thumbnail": "https://i.ytimg.com/vi/Zhafe0WALo0/hqdefault.jpg?v=6b24b8ee",
-          "horarioAgendadoUTC": "2026-12-18T11:30:00Z",
-          "horarioBrasilia": "18/12, 08:30",
-          "link": "https://www.youtube.com/watch?v=Zhafe0WALo0"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
       "canalId": "UCw5-xj3AKqEizC7MvHaIPqA",
       "nome": "ESPN Brasil",
       "logo": "https://yt3.ggpht.com/atSFp-_qcwnDISOTP77d1_noGzZ0fQ-ogLumFMNzdDJVWbJwueHbDeeSAezGe0gKgf9zmx8YgQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "5f_rfZ1ORtQ",
-          "titulo": "SORTEIO DA CHAMPIONS FEMININA AO VIVO: VEJA OS DUELOS DOS PLAYOFFS E DAS QUARTAS | MINA DE PASSE",
-          "thumbnail": "https://i.ytimg.com/vi/5f_rfZ1ORtQ/hqdefault.jpg?v=6b2404b4",
-          "horarioAgendadoUTC": "2026-12-18T12:00:00Z",
-          "horarioBrasilia": "18/12, 09:00",
-          "link": "https://www.youtube.com/watch?v=5f_rfZ1ORtQ"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
       "canalId": "UC_oToDrJ6uca7d1dFVBmLtg",
       "nome": "Canal GOAT",
       "logo": "https://yt3.ggpht.com/NtXade9YlBhuNpJu5Tcj-PRXH57GtNbON4e6KgaGhZnuqKPDvrhUGcQl88j7F72BKLAaZ72QEow=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
+      "totalLives": 5,
       "lives": [
         {
-          "videoId": "lK_kJEyzvsE",
-          "titulo": "LONDON CITY LIONESSES X MANCHESTER CITY | JOGO COMPLETO | WSL - WOMEN'S SUPER LEAGUE",
-          "thumbnail": "https://i.ytimg.com/vi/lK_kJEyzvsE/hqdefault.jpg?v=6b246ae1",
-          "horarioAgendadoUTC": "2026-12-18T16:20:00Z",
-          "horarioBrasilia": "18/12, 13:20",
-          "link": "https://www.youtube.com/watch?v=lK_kJEyzvsE"
+          "videoId": "dl8x3hdkPCM",
+          "titulo": "ASTON VILLA X LONDON CITY LIONESSES | AO VIVO E COM IMAGENS | WSL - WOMEN'S SUPER LEAGUE",
+          "thumbnail": "https://i.ytimg.com/vi/dl8x3hdkPCM/hqdefault.jpg?v=6b241e48",
+          "horarioAgendadoUTC": "2026-12-19T12:35:00Z",
+          "horarioBrasilia": "19/12, 09:35",
+          "link": "https://www.youtube.com/watch?v=dl8x3hdkPCM"
         },
         {
-          "videoId": "0NECPaJGvTk",
-          "titulo": "MIXTO X SPORT | AO VIVO E COM IMAGENS | COPA MARIA BONITA 2026",
-          "thumbnail": "https://i.ytimg.com/vi/0NECPaJGvTk/hqdefault.jpg?v=6b23119e",
-          "horarioAgendadoUTC": "2026-12-18T17:50:00Z",
-          "horarioBrasilia": "18/12, 14:50",
-          "link": "https://www.youtube.com/watch?v=0NECPaJGvTk"
+          "videoId": "koZZ6qmjLDM",
+          "titulo": "ELVERSBERG X HAMBURGO | AO VIVO E COM IMAGENS | BUNDESLIGA",
+          "thumbnail": "https://i.ytimg.com/vi/koZZ6qmjLDM/hqdefault.jpg?v=6b246d63",
+          "horarioAgendadoUTC": "2026-12-19T14:20:00Z",
+          "horarioBrasilia": "19/12, 11:20",
+          "link": "https://www.youtube.com/watch?v=koZZ6qmjLDM"
+        },
+        {
+          "videoId": "3YYYHIns4TU",
+          "titulo": "AL QADSIAH X AL AHLI | AO VIVO E COM IMAGENS | SUPERCOPA SAUDITA",
+          "thumbnail": "https://i.ytimg.com/vi/3YYYHIns4TU/hqdefault.jpg?v=6b167e51",
+          "horarioAgendadoUTC": "2026-12-19T16:30:00Z",
+          "horarioBrasilia": "19/12, 13:30",
+          "link": "https://www.youtube.com/watch?v=3YYYHIns4TU"
+        },
+        {
+          "videoId": "OzF-SUgH64s",
+          "titulo": "VITÓRIA X SAMPAIO CORRÊA | AO VIVO E COM IMAGENS | COPA MARIA BONITA 2026",
+          "thumbnail": "https://i.ytimg.com/vi/OzF-SUgH64s/hqdefault.jpg?v=6b241ad3",
+          "horarioAgendadoUTC": "2026-12-19T17:50:00Z",
+          "horarioBrasilia": "19/12, 14:50",
+          "link": "https://www.youtube.com/watch?v=OzF-SUgH64s"
+        },
+        {
+          "videoId": "vdiAV50Mf6k",
+          "titulo": "JUVENTUDE-SE X CEARÁ | AO VIVO E COM IMAGENS | COPA MARIA BONITA 2026",
+          "thumbnail": "https://i.ytimg.com/vi/vdiAV50Mf6k/hqdefault.jpg?v=6b241bfa",
+          "horarioAgendadoUTC": "2026-12-19T22:50:00Z",
+          "horarioBrasilia": "19/12, 19:50",
+          "link": "https://www.youtube.com/watch?v=vdiAV50Mf6k"
         }
       ],
       "erro": null
@@ -134,12 +172,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "djQ-CM93xmE",
-          "titulo": "AO VIVO: ENERGIE COTTBUS X HOLSTEIN KIEL | BUNDESLIGA 2 | 16ª RODADA",
-          "thumbnail": "https://i.ytimg.com/vi/djQ-CM93xmE/hqdefault.jpg?v=6b23dffb",
-          "horarioAgendadoUTC": "2026-12-18T17:30:00Z",
-          "horarioBrasilia": "18/12, 14:30",
-          "link": "https://www.youtube.com/watch?v=djQ-CM93xmE"
+          "videoId": "zkmcEQk_HAk",
+          "titulo": "AO VIVO: WOLFSBURG X ARMINIA BIELEFELD | BUNDESLIGA 2 | 16ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/zkmcEQk_HAk/hqdefault.jpg?v=6b23e210",
+          "horarioAgendadoUTC": "2026-12-19T12:00:00Z",
+          "horarioBrasilia": "19/12, 09:00",
+          "link": "https://www.youtube.com/watch?v=zkmcEQk_HAk"
         }
       ],
       "erro": null
@@ -156,15 +194,31 @@
       "canalId": "UCMcc9elPZGpg6eU4i3YaCpA",
       "nome": "SportyNet",
       "logo": "https://yt3.ggpht.com/gljY0R_KSQ6j9HLIgFWayZnekdpxPfCH-aKmm_2OFV5nru3CuGMtPTL8cG0qliPcM65gtTPb=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
+      "totalLives": 3,
       "lives": [
         {
-          "videoId": "qcl0MGpp93o",
-          "titulo": "HELLAS VERONA X CREMONESE: AO VIVO, COM IMAGENS E EXCLUSIVO | RODADA 18 | SÉRIE B ITALIANA",
-          "thumbnail": "https://i.ytimg.com/vi/qcl0MGpp93o/hqdefault.jpg?v=6b1f0a33",
-          "horarioAgendadoUTC": "2026-12-18T19:30:00Z",
-          "horarioBrasilia": "18/12, 16:30",
-          "link": "https://www.youtube.com/watch?v=qcl0MGpp93o"
+          "videoId": "zG7-hqnnCJg",
+          "titulo": "BAYER LEVERKUSEN X EINTRACHT FRANKFURT AO VIVO E COM IMAGENS | RODADA 14 | BUNDESLIGA",
+          "thumbnail": "https://i.ytimg.com/vi/zG7-hqnnCJg/hqdefault.jpg?v=6b215cc2",
+          "horarioAgendadoUTC": "2026-12-19T14:30:00Z",
+          "horarioBrasilia": "19/12, 11:30",
+          "link": "https://www.youtube.com/watch?v=zG7-hqnnCJg"
+        },
+        {
+          "videoId": "wEMd6Wxnvr8",
+          "titulo": "OSASUNA X VILLAREAL: AO VIVO, COM IMAGENS E EXCLUSIVO | LALIGA | RODADA 17",
+          "thumbnail": "https://i.ytimg.com/vi/wEMd6Wxnvr8/hqdefault.jpg?v=6b2163c2",
+          "horarioAgendadoUTC": "2026-12-19T17:00:00Z",
+          "horarioBrasilia": "19/12, 14:00",
+          "link": "https://www.youtube.com/watch?v=wEMd6Wxnvr8"
+        },
+        {
+          "videoId": "jieVeEeZaRw",
+          "titulo": "ASTERAS x PAOK: AO VIVO, COM IMAGENS E EXCLUSIVO | RODADA 15 | CAMPEONATO GREGO",
+          "thumbnail": "https://i.ytimg.com/vi/jieVeEeZaRw/hqdefault.jpg?v=6b215e91",
+          "horarioAgendadoUTC": "2026-12-19T17:15:00Z",
+          "horarioBrasilia": "19/12, 14:15",
+          "link": "https://www.youtube.com/watch?v=jieVeEeZaRw"
         }
       ],
       "erro": null
@@ -173,58 +227,16 @@
       "canalId": "UC3KHYFWeB0WimMBfm3NEahQ",
       "nome": "UOL Esporte",
       "logo": "https://yt3.ggpht.com/WnRMVUq4sj-Q1bAp8yz9y7WqUzqcbSZYQMkeMlHF1Kdv0fa39fw1zf3ylt1cil-ntjuL-s21TA=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 4,
-      "lives": [
-        {
-          "videoId": "uSvDfEsKQf0",
-          "titulo": "POSSE DE BOLA AO VIVO COM MAURO CEZAR, ARNALDO, TIRONI, JUCA KFOURI, TRAJANO E LAVIERI",
-          "thumbnail": "https://i.ytimg.com/vi/uSvDfEsKQf0/hqdefault.jpg?v=6b1c87bd",
-          "horarioAgendadoUTC": "2026-12-18T11:30:00Z",
-          "horarioBrasilia": "18/12, 08:30",
-          "link": "https://www.youtube.com/watch?v=uSvDfEsKQf0"
-        },
-        {
-          "videoId": "oOMexI8gbcE",
-          "titulo": "AL AIN X AL SADD | QATAR-UAE SUPER CUP 2026 | SUPER SHIELD | AO VIVO COM IMAGENS",
-          "thumbnail": "https://i.ytimg.com/vi/oOMexI8gbcE/hqdefault.jpg?v=6b203b2a",
-          "horarioAgendadoUTC": "2026-12-18T16:00:00Z",
-          "horarioBrasilia": "18/12, 13:00",
-          "link": "https://www.youtube.com/watch?v=oOMexI8gbcE"
-        },
-        {
-          "videoId": "2bythiorvPk",
-          "titulo": "DE PRIMEIRA | 18 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/2bythiorvPk/hqdefault.jpg?v=6b1c8efd",
-          "horarioAgendadoUTC": "2026-12-18T16:30:00Z",
-          "horarioBrasilia": "18/12, 13:30",
-          "link": "https://www.youtube.com/watch?v=2bythiorvPk"
-        },
-        {
-          "videoId": "AlCb5Q0DuG0",
-          "titulo": "FIM DE PAPO | 18 DE DEZEMBRO",
-          "thumbnail": "https://i.ytimg.com/vi/AlCb5Q0DuG0/hqdefault.jpg?v=6b248ff8",
-          "horarioAgendadoUTC": "2026-12-18T21:00:00Z",
-          "horarioBrasilia": "18/12, 18:00",
-          "link": "https://www.youtube.com/watch?v=AlCb5Q0DuG0"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
       "canalId": "UCH-BU-Os3JSo2L8lBQxE8KA",
       "nome": "Xsports",
       "logo": "https://yt3.ggpht.com/CTQyaT5nUAWjH0Vb-WIOrecZ3f4mAlS1N4niAFtIAX-g8gpTxITlkOY-dnRyh3th_1HxJ7KE=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "qlHgqVyzTkw",
-          "titulo": "AO VIVO: BRASÍLIA X PINHEIROS | NBB",
-          "thumbnail": "https://i.ytimg.com/vi/qlHgqVyzTkw/hqdefault.jpg?v=6b248598",
-          "horarioAgendadoUTC": "2026-12-18T23:00:00Z",
-          "horarioBrasilia": "18/12, 20:00",
-          "link": "https://www.youtube.com/watch?v=qlHgqVyzTkw"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
@@ -239,23 +251,15 @@
       "canalId": "UCfi9IhipFGSa0eD_EA8JHrA",
       "nome": "Canal GoLBrasil ",
       "logo": "https://yt3.ggpht.com/jH0azzxNbxmjDmzpzqV94Rnq0l3VUzxNinwPx4MqjEOTfkqbiCIxm-M0CQogVux0Z9_QJzy6=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
+      "totalLives": 1,
       "lives": [
         {
-          "videoId": "m4T_PKFwR7s",
-          "titulo": "AO VIVO: MIXTO-PB X SPORT I COPA MARIA BONITA PETROBRÁS I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/m4T_PKFwR7s/hqdefault.jpg?v=6b1bef1b",
-          "horarioAgendadoUTC": "2026-12-18T18:00:00Z",
-          "horarioBrasilia": "18/12, 15:00",
-          "link": "https://www.youtube.com/watch?v=m4T_PKFwR7s"
-        },
-        {
-          "videoId": "R7eB3UicW4o",
-          "titulo": "AO VIVO: INTER X O'PARRULO I LIGA ESPANHOLA DE FUTSAL I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/R7eB3UicW4o/hqdefault.jpg?v=6b200693",
-          "horarioAgendadoUTC": "2026-12-18T20:15:00Z",
-          "horarioBrasilia": "18/12, 17:15",
-          "link": "https://www.youtube.com/watch?v=R7eB3UicW4o"
+          "videoId": "mZZP2vMMMag",
+          "titulo": "AO VIVO: VITÓRIA-BA X SAMPAIO CORRÊA I JUVENTUDE-SE X CEARÁ I COPA MARIA BONITA PETROBRÁS",
+          "thumbnail": "https://i.ytimg.com/vi/mZZP2vMMMag/hqdefault.jpg?v=6b1bf0b8",
+          "horarioAgendadoUTC": "2026-12-19T18:00:00Z",
+          "horarioBrasilia": "19/12, 15:00",
+          "link": "https://www.youtube.com/watch?v=mZZP2vMMMag"
         }
       ],
       "erro": null
