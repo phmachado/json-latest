@@ -1,61 +1,36 @@
 {
-  "geradoEm": "2026-12-21T09:58:22.801Z",
-  "data": "2026-12-21",
+  "geradoEm": "2026-12-22T09:58:22.607Z",
+  "data": "2026-12-22",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "nome": "CazéTV",
       "logo": "https://yt3.ggpht.com/E87tonqG3-1IJS_oOyNrqY_3FC7ng4kDboZKuVA4lJzFMMceTuczH6rHRoSduBDux9CccbNypQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "hOYv7f1louI",
-          "titulo": "AO VIVO:  LUCAS BRAATHEN NA DESCIDA DA COPA DO MUNDO DE ESQUI ALPINO | ETAPA DE ALTA BADIA",
-          "thumbnail": "https://i.ytimg.com/vi/hOYv7f1louI/hqdefault.jpg?v=6b289762",
-          "horarioAgendadoUTC": "2026-12-21T16:25:00Z",
-          "horarioBrasilia": "21/12, 13:25",
-          "link": "https://www.youtube.com/watch?v=hOYv7f1louI"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
       "canalId": "UCgCKagVhzGnZcuP9bSMgMCg",
       "nome": "ge tv",
       "logo": "https://yt3.ggpht.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 4,
+      "totalLives": 2,
       "lives": [
         {
-          "videoId": "1EsQK9FyCt0",
+          "videoId": "eqH0Z4LSBd0",
           "titulo": "CENTRAL DO MERCADO AO VIVO! AS ÚLTIMAS DO MERCADO DE TRASFERÊNCIAS DO FUTEBOL | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/1EsQK9FyCt0/hqdefault.jpg?v=6b255cb9",
-          "horarioAgendadoUTC": "2026-12-21T14:00:00Z",
-          "horarioBrasilia": "21/12, 11:00",
-          "link": "https://www.youtube.com/watch?v=1EsQK9FyCt0"
+          "thumbnail": "https://i.ytimg.com/vi/eqH0Z4LSBd0/hqdefault.jpg?v=6b255e2c",
+          "horarioAgendadoUTC": "2026-12-22T14:00:00Z",
+          "horarioBrasilia": "22/12, 11:00",
+          "link": "https://www.youtube.com/watch?v=eqH0Z4LSBd0"
         },
         {
-          "videoId": "pMd5505w7OE",
-          "titulo": "REPRISE: BRASÍLIA X SESI-BAURU | SUPERLIGA FEMININA DE VÔLEI 2026/27 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/pMd5505w7OE/hqdefault.jpg?v=6b273c0d",
-          "horarioAgendadoUTC": "2026-12-21T18:00:00Z",
-          "horarioBrasilia": "21/12, 15:00",
-          "link": "https://www.youtube.com/watch?v=pMd5505w7OE"
-        },
-        {
-          "videoId": "UfDOrRS3J74",
-          "titulo": "AO VIVO: RICARDINHO E CAROL GATTAZ NO LEVANTOU, CORTOU! | VÔLEI | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/UfDOrRS3J74/hqdefault.jpg?v=6b25a58d",
-          "horarioAgendadoUTC": "2026-12-21T20:00:00Z",
-          "horarioBrasilia": "21/12, 17:00",
-          "link": "https://www.youtube.com/watch?v=UfDOrRS3J74"
-        },
-        {
-          "videoId": "fLTvM7LHdF0",
-          "titulo": "AO VIVO: PRAIA CLUBE  X MONTES CLAROS  I VÔLEI | SUPERLIGA MASCULINA 2026 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/fLTvM7LHdF0/hqdefault.jpg?v=6b22dcd0",
-          "horarioAgendadoUTC": "2026-12-21T21:15:00Z",
-          "horarioBrasilia": "21/12, 18:15",
-          "link": "https://www.youtube.com/watch?v=fLTvM7LHdF0"
+          "videoId": "yqPaEeOyPQw",
+          "titulo": "AO VIVO! PRIMEIRA DESCIDA ANALISA SEMANA 15 DA TEMPORADA REGULAR DA NFL! #podcast | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/yqPaEeOyPQw/hqdefault.jpg?v=6b2963b7",
+          "horarioAgendadoUTC": "2026-12-22T14:00:00Z",
+          "horarioBrasilia": "22/12, 11:00",
+          "link": "https://www.youtube.com/watch?v=yqPaEeOyPQw"
         }
       ],
       "erro": null
@@ -80,31 +55,15 @@
       "canalId": "UC_oToDrJ6uca7d1dFVBmLtg",
       "nome": "Canal GOAT",
       "logo": "https://yt3.ggpht.com/NtXade9YlBhuNpJu5Tcj-PRXH57GtNbON4e6KgaGhZnuqKPDvrhUGcQl88j7F72BKLAaZ72QEow=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 3,
+      "totalLives": 1,
       "lives": [
         {
-          "videoId": "XseZua8n3BQ",
-          "titulo": "AL RIYADH X AL HILAL | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
-          "thumbnail": "https://i.ytimg.com/vi/XseZua8n3BQ/hqdefault.jpg?v=6aca02f5",
-          "horarioAgendadoUTC": "2026-12-21T14:15:00Z",
-          "horarioBrasilia": "21/12, 11:15",
-          "link": "https://www.youtube.com/watch?v=XseZua8n3BQ"
-        },
-        {
-          "videoId": "9PDzCd5P9pQ",
-          "titulo": "AL ITTIHAD X AL SHABAB | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
-          "thumbnail": "https://i.ytimg.com/vi/9PDzCd5P9pQ/hqdefault.jpg?v=6b0c64bc",
-          "horarioAgendadoUTC": "2026-12-21T17:20:00Z",
-          "horarioBrasilia": "21/12, 14:20",
-          "link": "https://www.youtube.com/watch?v=9PDzCd5P9pQ"
-        },
-        {
-          "videoId": "TmvOUYtzZ8o",
-          "titulo": "CRISTIANO RONALDO EM MAIS UMA FINAL, COPA MARIA BONITA E MAIS! I SE FOR CHORAR MANDA ÁUDIO",
-          "thumbnail": "https://i.ytimg.com/vi/TmvOUYtzZ8o/hqdefault.jpg?v=6b289c48",
-          "horarioAgendadoUTC": "2026-12-21T19:00:00Z",
-          "horarioBrasilia": "21/12, 16:00",
-          "link": "https://www.youtube.com/watch?v=TmvOUYtzZ8o"
+          "videoId": "qVSzw9Pbyu4",
+          "titulo": "ELVERSBERG X HAMBURGO | REPRISE | BUNDESLIGA",
+          "thumbnail": "https://i.ytimg.com/vi/qVSzw9Pbyu4/hqdefault.jpg?v=6b298ed9",
+          "horarioAgendadoUTC": "2026-12-22T17:00:00Z",
+          "horarioBrasilia": "22/12, 14:00",
+          "link": "https://www.youtube.com/watch?v=qVSzw9Pbyu4"
         }
       ],
       "erro": null
@@ -132,12 +91,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "WNOwlPdBQ1E",
-          "titulo": "ATLHETIC BILBAO x REAL BÉTIS: AO VIVO, COM IMAGENS E EXCLUSIVO | LALIGA | RODADA 17",
-          "thumbnail": "https://i.ytimg.com/vi/WNOwlPdBQ1E/hqdefault.jpg?v=6b217cee",
-          "horarioAgendadoUTC": "2026-12-21T20:00:00Z",
-          "horarioBrasilia": "21/12, 17:00",
-          "link": "https://www.youtube.com/watch?v=WNOwlPdBQ1E"
+          "videoId": "4SBG1jo-PI8",
+          "titulo": "INTER DE MILÃO x LAZIO: AO VIVO E COM IMAGENS | FINAL | SUPERCOPA DA ITÁLIA",
+          "thumbnail": "https://i.ytimg.com/vi/4SBG1jo-PI8/hqdefault.jpg?v=6b29ca26",
+          "horarioAgendadoUTC": "2026-12-22T19:00:00Z",
+          "horarioBrasilia": "22/12, 16:00",
+          "link": "https://www.youtube.com/watch?v=4SBG1jo-PI8"
         }
       ],
       "erro": null
@@ -149,20 +108,20 @@
       "totalLives": 2,
       "lives": [
         {
-          "videoId": "TrE6MDMVEvI",
-          "titulo": "POSSE DE BOLA AO VIVO COM MAURO CEZAR, ARNALDO, TIRONI, JUCA KFOURI, TRAJANO E LAVIERI",
-          "thumbnail": "https://i.ytimg.com/vi/TrE6MDMVEvI/hqdefault.jpg?v=6b26f4c0",
-          "horarioAgendadoUTC": "2026-12-21T12:00:00Z",
-          "horarioBrasilia": "21/12, 09:00",
-          "link": "https://www.youtube.com/watch?v=TrE6MDMVEvI"
+          "videoId": "u6r2TVHGSN4",
+          "titulo": "UOL NEWS ESPORTE | 22/12",
+          "thumbnail": "https://i.ytimg.com/vi/u6r2TVHGSN4/hqdefault.jpg?v=6b26f6a4",
+          "horarioAgendadoUTC": "2026-12-22T12:00:00Z",
+          "horarioBrasilia": "22/12, 09:00",
+          "link": "https://www.youtube.com/watch?v=u6r2TVHGSN4"
         },
         {
-          "videoId": "R3keinvtBVU",
-          "titulo": "DE PRIMEIRA | 21/12",
-          "thumbnail": "https://i.ytimg.com/vi/R3keinvtBVU/hqdefault.jpg?v=6b26f5f5",
-          "horarioAgendadoUTC": "2026-12-21T16:30:00Z",
-          "horarioBrasilia": "21/12, 13:30",
-          "link": "https://www.youtube.com/watch?v=R3keinvtBVU"
+          "videoId": "6DtFYPCm3GY",
+          "titulo": "DE PRIMEIRA | 22/12",
+          "thumbnail": "https://i.ytimg.com/vi/6DtFYPCm3GY/hqdefault.jpg?v=6b26f6fd",
+          "horarioAgendadoUTC": "2026-12-22T16:30:00Z",
+          "horarioBrasilia": "22/12, 13:30",
+          "link": "https://www.youtube.com/watch?v=6DtFYPCm3GY"
         }
       ],
       "erro": null
@@ -174,20 +133,20 @@
       "totalLives": 2,
       "lives": [
         {
-          "videoId": "TrKdR2FPN18",
-          "titulo": "AO VIVO: BRASÍLIA X BAURU | NBB",
-          "thumbnail": "https://i.ytimg.com/vi/TrKdR2FPN18/hqdefault.jpg?v=6b26a3fd",
-          "horarioAgendadoUTC": "2026-12-21T23:00:00Z",
-          "horarioBrasilia": "21/12, 20:00",
-          "link": "https://www.youtube.com/watch?v=TrKdR2FPN18"
+          "videoId": "nQV7AhBeaTI",
+          "titulo": "AO VIVO: BESIKTAS X FENERBAHCE | EUROLIGA DE BASQUETE",
+          "thumbnail": "https://i.ytimg.com/vi/nQV7AhBeaTI/hqdefault.jpg?v=6b26a4ff",
+          "horarioAgendadoUTC": "2026-12-22T16:45:00Z",
+          "horarioBrasilia": "22/12, 13:45",
+          "link": "https://www.youtube.com/watch?v=nQV7AhBeaTI"
         },
         {
-          "videoId": "cUXLMQvHbTw",
-          "titulo": "MERCADO DA BOLA E CONTAGEM REGRESSIVA PARA O GOL 1000 DE CR7 | RODADA XSPORTS",
-          "thumbnail": "https://i.ytimg.com/vi/cUXLMQvHbTw/hqdefault.jpg?v=6b2875c9",
-          "horarioAgendadoUTC": "2026-12-22T01:15:00Z",
-          "horarioBrasilia": "21/12, 22:15",
-          "link": "https://www.youtube.com/watch?v=cUXLMQvHbTw"
+          "videoId": "Cd8KTtmBzdo",
+          "titulo": "AO VIVO: VIRTUS BOLOGNA X REAL MADRID | EUROLIGA DE BASQUETE",
+          "thumbnail": "https://i.ytimg.com/vi/Cd8KTtmBzdo/hqdefault.jpg?v=6b26a9fa",
+          "horarioAgendadoUTC": "2026-12-22T19:20:00Z",
+          "horarioBrasilia": "22/12, 16:20",
+          "link": "https://www.youtube.com/watch?v=Cd8KTtmBzdo"
         }
       ],
       "erro": null
@@ -204,8 +163,17 @@
       "canalId": "UCfi9IhipFGSa0eD_EA8JHrA",
       "nome": "Canal GoLBrasil ",
       "logo": "https://yt3.ggpht.com/jH0azzxNbxmjDmzpzqV94Rnq0l3VUzxNinwPx4MqjEOTfkqbiCIxm-M0CQogVux0Z9_QJzy6=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 1,
+      "lives": [
+        {
+          "videoId": "Z0Zc2NIAhOc",
+          "titulo": "AO VIVO: NOIA X BARCELONA I LIGA ESPANHOLA DE FUTSAL I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/Z0Zc2NIAhOc/hqdefault.jpg?v=6b29db48",
+          "horarioAgendadoUTC": "2026-12-22T19:45:00Z",
+          "horarioBrasilia": "22/12, 16:45",
+          "link": "https://www.youtube.com/watch?v=Z0Zc2NIAhOc"
+        }
+      ],
       "erro": null
     }
   ]
