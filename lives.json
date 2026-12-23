@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2026-12-22T09:58:22.607Z",
-  "data": "2026-12-22",
+  "geradoEm": "2026-12-23T09:58:26.425Z",
+  "data": "2026-12-23",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
@@ -14,23 +14,15 @@
       "canalId": "UCgCKagVhzGnZcuP9bSMgMCg",
       "nome": "ge tv",
       "logo": "https://yt3.ggpht.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
+      "totalLives": 1,
       "lives": [
         {
-          "videoId": "eqH0Z4LSBd0",
-          "titulo": "CENTRAL DO MERCADO AO VIVO! AS ÚLTIMAS DO MERCADO DE TRASFERÊNCIAS DO FUTEBOL | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/eqH0Z4LSBd0/hqdefault.jpg?v=6b255e2c",
-          "horarioAgendadoUTC": "2026-12-22T14:00:00Z",
-          "horarioBrasilia": "22/12, 11:00",
-          "link": "https://www.youtube.com/watch?v=eqH0Z4LSBd0"
-        },
-        {
-          "videoId": "yqPaEeOyPQw",
-          "titulo": "AO VIVO! PRIMEIRA DESCIDA ANALISA SEMANA 15 DA TEMPORADA REGULAR DA NFL! #podcast | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/yqPaEeOyPQw/hqdefault.jpg?v=6b2963b7",
-          "horarioAgendadoUTC": "2026-12-22T14:00:00Z",
-          "horarioBrasilia": "22/12, 11:00",
-          "link": "https://www.youtube.com/watch?v=yqPaEeOyPQw"
+          "videoId": "qNNBR7aihV0",
+          "titulo": "AO VIVO:  GUARULHOS X SESI BAURU I VÔLEI | SUPERLIGA MASCULINA 2026 | ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/qNNBR7aihV0/hqdefault.jpg?v=6b22fdcb",
+          "horarioAgendadoUTC": "2026-12-23T21:00:00Z",
+          "horarioBrasilia": "23/12, 18:00",
+          "link": "https://www.youtube.com/watch?v=qNNBR7aihV0"
         }
       ],
       "erro": null
@@ -55,15 +47,23 @@
       "canalId": "UC_oToDrJ6uca7d1dFVBmLtg",
       "nome": "Canal GOAT",
       "logo": "https://yt3.ggpht.com/NtXade9YlBhuNpJu5Tcj-PRXH57GtNbON4e6KgaGhZnuqKPDvrhUGcQl88j7F72BKLAaZ72QEow=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
+      "totalLives": 2,
       "lives": [
         {
-          "videoId": "qVSzw9Pbyu4",
-          "titulo": "ELVERSBERG X HAMBURGO | REPRISE | BUNDESLIGA",
-          "thumbnail": "https://i.ytimg.com/vi/qVSzw9Pbyu4/hqdefault.jpg?v=6b298ed9",
-          "horarioAgendadoUTC": "2026-12-22T17:00:00Z",
-          "horarioBrasilia": "22/12, 14:00",
-          "link": "https://www.youtube.com/watch?v=qVSzw9Pbyu4"
+          "videoId": "U82994672_8",
+          "titulo": "AL AHLI X AL NASSR | FINAL | AO VIVO E COM IMAGENS | SUPERCOPA SAUDITA",
+          "thumbnail": "https://i.ytimg.com/vi/U82994672_8/hqdefault.jpg?v=6b294528",
+          "horarioAgendadoUTC": "2026-12-23T15:00:00Z",
+          "horarioBrasilia": "23/12, 12:00",
+          "link": "https://www.youtube.com/watch?v=U82994672_8"
+        },
+        {
+          "videoId": "ER63vDNP69M",
+          "titulo": "SPORT X PIRIPIRI | FINAL | AO VIVO E COM IMAGENS | COPA MARIA BONITA 2026",
+          "thumbnail": "https://i.ytimg.com/vi/ER63vDNP69M/hqdefault.jpg?v=6b2adbef",
+          "horarioAgendadoUTC": "2026-12-23T18:20:00Z",
+          "horarioBrasilia": "23/12, 15:20",
+          "link": "https://www.youtube.com/watch?v=ER63vDNP69M"
         }
       ],
       "erro": null
@@ -91,12 +91,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "4SBG1jo-PI8",
-          "titulo": "INTER DE MILÃO x LAZIO: AO VIVO E COM IMAGENS | FINAL | SUPERCOPA DA ITÁLIA",
-          "thumbnail": "https://i.ytimg.com/vi/4SBG1jo-PI8/hqdefault.jpg?v=6b29ca26",
-          "horarioAgendadoUTC": "2026-12-22T19:00:00Z",
-          "horarioBrasilia": "22/12, 16:00",
-          "link": "https://www.youtube.com/watch?v=4SBG1jo-PI8"
+          "videoId": "DRkfnuXjLpg",
+          "titulo": "OLYMPIACOS x AEK: AO VIVO, COM IMAGENS E EXCLUSIVO | RODADA 13 | CAMPEONATO GREGO",
+          "thumbnail": "https://i.ytimg.com/vi/DRkfnuXjLpg/hqdefault.jpg?v=6b218250",
+          "horarioAgendadoUTC": "2026-12-23T18:00:00Z",
+          "horarioBrasilia": "23/12, 15:00",
+          "link": "https://www.youtube.com/watch?v=DRkfnuXjLpg"
         }
       ],
       "erro": null
@@ -108,20 +108,20 @@
       "totalLives": 2,
       "lives": [
         {
-          "videoId": "u6r2TVHGSN4",
-          "titulo": "UOL NEWS ESPORTE | 22/12",
-          "thumbnail": "https://i.ytimg.com/vi/u6r2TVHGSN4/hqdefault.jpg?v=6b26f6a4",
-          "horarioAgendadoUTC": "2026-12-22T12:00:00Z",
-          "horarioBrasilia": "22/12, 09:00",
-          "link": "https://www.youtube.com/watch?v=u6r2TVHGSN4"
+          "videoId": "QPsbALADfVs",
+          "titulo": "UOL NEWS ESPORTE | 23/12",
+          "thumbnail": "https://i.ytimg.com/vi/QPsbALADfVs/hqdefault.jpg?v=6b26f75e",
+          "horarioAgendadoUTC": "2026-12-23T12:00:00Z",
+          "horarioBrasilia": "23/12, 09:00",
+          "link": "https://www.youtube.com/watch?v=QPsbALADfVs"
         },
         {
-          "videoId": "6DtFYPCm3GY",
-          "titulo": "DE PRIMEIRA | 22/12",
-          "thumbnail": "https://i.ytimg.com/vi/6DtFYPCm3GY/hqdefault.jpg?v=6b26f6fd",
-          "horarioAgendadoUTC": "2026-12-22T16:30:00Z",
-          "horarioBrasilia": "22/12, 13:30",
-          "link": "https://www.youtube.com/watch?v=6DtFYPCm3GY"
+          "videoId": "vVvrPydUXGo",
+          "titulo": "DE PRIMEIRA | 23/12",
+          "thumbnail": "https://i.ytimg.com/vi/vVvrPydUXGo/hqdefault.jpg?v=6b26f7ad",
+          "horarioAgendadoUTC": "2026-12-23T16:30:00Z",
+          "horarioBrasilia": "23/12, 13:30",
+          "link": "https://www.youtube.com/watch?v=vVvrPydUXGo"
         }
       ],
       "erro": null
@@ -133,20 +133,20 @@
       "totalLives": 2,
       "lives": [
         {
-          "videoId": "nQV7AhBeaTI",
-          "titulo": "AO VIVO: BESIKTAS X FENERBAHCE | EUROLIGA DE BASQUETE",
-          "thumbnail": "https://i.ytimg.com/vi/nQV7AhBeaTI/hqdefault.jpg?v=6b26a4ff",
-          "horarioAgendadoUTC": "2026-12-22T16:45:00Z",
-          "horarioBrasilia": "22/12, 13:45",
-          "link": "https://www.youtube.com/watch?v=nQV7AhBeaTI"
+          "videoId": "2HQ5UVQNAjQ",
+          "titulo": "AO VIVO: DUBAI X PANATHINAIKOS | EUROLIGA DE BASQUETE",
+          "thumbnail": "https://i.ytimg.com/vi/2HQ5UVQNAjQ/hqdefault.jpg?v=6b26aefb",
+          "horarioAgendadoUTC": "2026-12-23T16:00:00Z",
+          "horarioBrasilia": "23/12, 13:00",
+          "link": "https://www.youtube.com/watch?v=2HQ5UVQNAjQ"
         },
         {
-          "videoId": "Cd8KTtmBzdo",
-          "titulo": "AO VIVO: VIRTUS BOLOGNA X REAL MADRID | EUROLIGA DE BASQUETE",
-          "thumbnail": "https://i.ytimg.com/vi/Cd8KTtmBzdo/hqdefault.jpg?v=6b26a9fa",
-          "horarioAgendadoUTC": "2026-12-22T19:20:00Z",
-          "horarioBrasilia": "22/12, 16:20",
-          "link": "https://www.youtube.com/watch?v=Cd8KTtmBzdo"
+          "videoId": "70a5zOiRSS4",
+          "titulo": "AO VIVO: FLAMENGO X PINHEIROS | NBB",
+          "thumbnail": "https://i.ytimg.com/vi/70a5zOiRSS4/hqdefault.jpg?v=6b26aa2f",
+          "horarioAgendadoUTC": "2026-12-23T22:45:00Z",
+          "horarioBrasilia": "23/12, 19:45",
+          "link": "https://www.youtube.com/watch?v=70a5zOiRSS4"
         }
       ],
       "erro": null
@@ -166,12 +166,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "Z0Zc2NIAhOc",
-          "titulo": "AO VIVO: NOIA X BARCELONA I LIGA ESPANHOLA DE FUTSAL I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/Z0Zc2NIAhOc/hqdefault.jpg?v=6b29db48",
-          "horarioAgendadoUTC": "2026-12-22T19:45:00Z",
-          "horarioBrasilia": "22/12, 16:45",
-          "link": "https://www.youtube.com/watch?v=Z0Zc2NIAhOc"
+          "videoId": "rIjZEx1RqaY",
+          "titulo": "AO VIVO: FINAL I COPA MARIA BONITA PETROBRÁS I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/rIjZEx1RqaY/hqdefault.jpg?v=6b2af35f",
+          "horarioAgendadoUTC": "2026-12-23T18:30:00Z",
+          "horarioBrasilia": "23/12, 15:30",
+          "link": "https://www.youtube.com/watch?v=rIjZEx1RqaY"
         }
       ],
       "erro": null
