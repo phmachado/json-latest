@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2026-12-24T09:58:21.718Z",
-  "data": "2026-12-24",
+  "geradoEm": "2026-12-25T09:58:24.964Z",
+  "data": "2026-12-25",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
@@ -14,17 +14,8 @@
       "canalId": "UCgCKagVhzGnZcuP9bSMgMCg",
       "nome": "ge tv",
       "logo": "https://yt3.ggpht.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "gE39OXBAhzs",
-          "titulo": "AO VIVO: HOUSTON TEXANS X PHILADELPHIA EAGLES | NFL 2026/27 | SEMANA 16 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/gE39OXBAhzs/hqdefault.jpg?v=6b1af0d4",
-          "horarioAgendadoUTC": "2026-12-25T00:55:00Z",
-          "horarioBrasilia": "24/12, 21:55",
-          "link": "https://www.youtube.com/watch?v=gE39OXBAhzs"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
