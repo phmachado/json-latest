@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2026-12-25T09:58:24.964Z",
-  "data": "2026-12-25",
+  "geradoEm": "2026-12-26T09:58:31.188Z",
+  "data": "2026-12-26",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
@@ -30,16 +30,34 @@
       "canalId": "UCw5-xj3AKqEizC7MvHaIPqA",
       "nome": "ESPN Brasil",
       "logo": "https://yt3.ggpht.com/atSFp-_qcwnDISOTP77d1_noGzZ0fQ-ogLumFMNzdDJVWbJwueHbDeeSAezGe0gKgf9zmx8YgQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 1,
+      "lives": [
+        {
+          "videoId": "KAyFeu9yaAs",
+          "titulo": "EVERTON X SUNDERLAND AO VIVO: JOGO DA PREMIER LEAGUE COM IMAGENS E DE GRAÇA | ESPN",
+          "thumbnail": "https://i.ytimg.com/vi/KAyFeu9yaAs/hqdefault.jpg?v=6b242aa3",
+          "horarioAgendadoUTC": "2026-12-26T15:00:00Z",
+          "horarioBrasilia": "26/12, 12:00",
+          "link": "https://www.youtube.com/watch?v=KAyFeu9yaAs"
+        }
+      ],
       "erro": null
     },
     {
       "canalId": "UC_oToDrJ6uca7d1dFVBmLtg",
       "nome": "Canal GOAT",
       "logo": "https://yt3.ggpht.com/NtXade9YlBhuNpJu5Tcj-PRXH57GtNbON4e6KgaGhZnuqKPDvrhUGcQl88j7F72BKLAaZ72QEow=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 1,
+      "lives": [
+        {
+          "videoId": "KXGvawDhrDo",
+          "titulo": "AL AHLI X AL NASSR | FINAL | REPRISE | SUPERCOPA SAUDITA",
+          "thumbnail": "https://i.ytimg.com/vi/KXGvawDhrDo/hqdefault.jpg?v=6b2f1f80",
+          "horarioAgendadoUTC": "2026-12-26T14:30:00Z",
+          "horarioBrasilia": "26/12, 11:30",
+          "link": "https://www.youtube.com/watch?v=KXGvawDhrDo"
+        }
+      ],
       "erro": null
     },
     {
@@ -94,8 +112,89 @@
       "canalId": "UCfi9IhipFGSa0eD_EA8JHrA",
       "nome": "Canal GoLBrasil ",
       "logo": "https://yt3.ggpht.com/jH0azzxNbxmjDmzpzqV94Rnq0l3VUzxNinwPx4MqjEOTfkqbiCIxm-M0CQogVux0Z9_QJzy6=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 10,
+      "lives": [
+        {
+          "videoId": "VWDnRs5VrRk",
+          "titulo": "FLAMENGO (RJ) X GUARANI (SP) - TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/VWDnRs5VrRk/hqdefault.jpg?v=6b2f4368",
+          "horarioAgendadoUTC": "2026-12-26T10:23:00Z",
+          "horarioBrasilia": "26/12, 07:23",
+          "link": "https://www.youtube.com/watch?v=VWDnRs5VrRk"
+        },
+        {
+          "videoId": "KM6mk3TmvvE",
+          "titulo": "BAYERN DE MUNIQUE x RB LEIPZIG I TELEKON CUP 2026 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/KM6mk3TmvvE/hqdefault.jpg?v=6b2f251b",
+          "horarioAgendadoUTC": "2026-12-26T11:27:00Z",
+          "horarioBrasilia": "26/12, 08:27",
+          "link": "https://www.youtube.com/watch?v=KM6mk3TmvvE"
+        },
+        {
+          "videoId": "qht2fgYwSAY",
+          "titulo": "GUARANI (SP) X VASCO (RJ) - TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/qht2fgYwSAY/hqdefault.jpg?v=6b2efeb5",
+          "horarioAgendadoUTC": "2026-12-26T13:13:00Z",
+          "horarioBrasilia": "26/12, 10:13",
+          "link": "https://www.youtube.com/watch?v=qht2fgYwSAY"
+        },
+        {
+          "videoId": "a5tGrU5a8Ms",
+          "titulo": "FLAMENGO (RJ) X BOTAFOGO (RJ) I TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/a5tGrU5a8Ms/hqdefault.jpg?v=6b2efecd",
+          "horarioAgendadoUTC": "2026-12-26T14:20:00Z",
+          "horarioBrasilia": "26/12, 11:20",
+          "link": "https://www.youtube.com/watch?v=a5tGrU5a8Ms"
+        },
+        {
+          "videoId": "XGN2-HSRVCw",
+          "titulo": "GRASSHOPPER X YOUNG BOYS I LIGA DA SUÍÇA I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/XGN2-HSRVCw/hqdefault.jpg?v=6b2f3773",
+          "horarioAgendadoUTC": "2026-12-26T15:26:00Z",
+          "horarioBrasilia": "26/12, 12:26",
+          "link": "https://www.youtube.com/watch?v=XGN2-HSRVCw"
+        },
+        {
+          "videoId": "KsbBhXkdtxw",
+          "titulo": "AO VIVO: KILMARNOCK X RANGERS I LIGA DA ESCÓCIA I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/KsbBhXkdtxw/hqdefault.jpg?v=6b2c22e1",
+          "horarioAgendadoUTC": "2026-12-26T17:45:00Z",
+          "horarioBrasilia": "26/12, 14:45",
+          "link": "https://www.youtube.com/watch?v=KsbBhXkdtxw"
+        },
+        {
+          "videoId": "q4dwKqE7txo",
+          "titulo": "LOKOMOTIV MOSCOU X SPARTAK MOSCOU I LIGA DA RÚSSIA 2026/27 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/q4dwKqE7txo/hqdefault.jpg?v=6b2f266b",
+          "horarioAgendadoUTC": "2026-12-26T19:45:00Z",
+          "horarioBrasilia": "26/12, 16:45",
+          "link": "https://www.youtube.com/watch?v=q4dwKqE7txo"
+        },
+        {
+          "videoId": "q4rwRCeuwW8",
+          "titulo": "ZLIN X SPARTA PRAGA I LIGA CHECA 2026/27 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/q4rwRCeuwW8/hqdefault.jpg?v=6b2f27f1",
+          "horarioAgendadoUTC": "2026-12-26T21:40:00Z",
+          "horarioBrasilia": "26/12, 18:40",
+          "link": "https://www.youtube.com/watch?v=q4rwRCeuwW8"
+        },
+        {
+          "videoId": "XpAwLI7LM_0",
+          "titulo": "FLAMENGO X ESTUDIANTES DE MÉRIDA | LIBERTADORES SUB-20 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/XpAwLI7LM_0/hqdefault.jpg?v=6b2f2ad0",
+          "horarioAgendadoUTC": "2026-12-26T23:40:00Z",
+          "horarioBrasilia": "26/12, 20:40",
+          "link": "https://www.youtube.com/watch?v=XpAwLI7LM_0"
+        },
+        {
+          "videoId": "zNHMIU3FCFo",
+          "titulo": "PALMEIRAS X UNIVERSIDAD CATÓLICA | LIBERTADORES SUB-20 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/zNHMIU3FCFo/hqdefault.jpg?v=6b2f2a73",
+          "horarioAgendadoUTC": "2026-12-27T01:50:00Z",
+          "horarioBrasilia": "26/12, 22:50",
+          "link": "https://www.youtube.com/watch?v=zNHMIU3FCFo"
+        }
+      ],
       "erro": null
     }
   ]
