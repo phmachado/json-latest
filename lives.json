@@ -1,36 +1,20 @@
 {
-  "geradoEm": "2026-12-27T09:58:27.412Z",
-  "data": "2026-12-27",
+  "geradoEm": "2026-12-28T09:58:23.773Z",
+  "data": "2026-12-28",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "nome": "CazéTV",
       "logo": "https://yt3.ggpht.com/E87tonqG3-1IJS_oOyNrqY_3FC7ng4kDboZKuVA4lJzFMMceTuczH6rHRoSduBDux9CccbNypQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 3,
+      "totalLives": 1,
       "lives": [
         {
-          "videoId": "Z3JUjEoiPD8",
-          "titulo": "REPRISE: PSG X MAMELODI! VEJA COMO O PSG CONQUISTOU O MUNDIAL DE CLUBES",
-          "thumbnail": "https://i.ytimg.com/vi/Z3JUjEoiPD8/hqdefault.jpg?v=6b304fdf",
-          "horarioAgendadoUTC": "2026-12-27T16:30:00Z",
-          "horarioBrasilia": "27/12, 13:30",
-          "link": "https://www.youtube.com/watch?v=Z3JUjEoiPD8"
-        },
-        {
-          "videoId": "Mch0LsD22Eg",
-          "titulo": "AO VIVO: CRYSTAL PALACE X ARSENAL | PREMIER LEAGUE 26/27 | 17ª RODADA",
-          "thumbnail": "https://i.ytimg.com/vi/Mch0LsD22Eg/hqdefault.jpg?v=6b302f05",
-          "horarioAgendadoUTC": "2026-12-27T18:00:00Z",
-          "horarioBrasilia": "27/12, 15:00",
-          "link": "https://www.youtube.com/watch?v=Mch0LsD22Eg"
-        },
-        {
-          "videoId": "adh8CEErg5I",
-          "titulo": "BIGODE X CAVANHAQUE! A PELADA DE FIM DE ANO DA CAZÉTV SAIU DO CONTROLE!",
-          "thumbnail": "https://i.ytimg.com/vi/adh8CEErg5I/hqdefault.jpg?v=6b3050b1",
-          "horarioAgendadoUTC": "2026-12-27T23:30:00Z",
-          "horarioBrasilia": "27/12, 20:30",
-          "link": "https://www.youtube.com/watch?v=adh8CEErg5I"
+          "videoId": "eHXIvpZ00pI",
+          "titulo": "AO VIVO: PREMIAÇÃO GLOBE SOCCER AWARDS 2026",
+          "thumbnail": "https://i.ytimg.com/vi/eHXIvpZ00pI/hqdefault.jpg?v=6b31863d",
+          "horarioAgendadoUTC": "2026-12-28T13:55:00Z",
+          "horarioBrasilia": "28/12, 10:55",
+          "link": "https://www.youtube.com/watch?v=eHXIvpZ00pI"
         }
       ],
       "erro": null
@@ -39,23 +23,15 @@
       "canalId": "UCgCKagVhzGnZcuP9bSMgMCg",
       "nome": "ge tv",
       "logo": "https://yt3.ggpht.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
+      "totalLives": 1,
       "lives": [
         {
-          "videoId": "TEF3wocVKjU",
-          "titulo": "AO VIVO: JOGO DAS ESTRELAS COM ZICO 2026 | ZICO ALL-STAR GAME | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/TEF3wocVKjU/hqdefault.jpg?v=6b2acd4b",
-          "horarioAgendadoUTC": "2026-12-27T18:30:00Z",
-          "horarioBrasilia": "27/12, 15:30",
-          "link": "https://www.youtube.com/watch?v=TEF3wocVKjU"
-        },
-        {
-          "videoId": "xH2-6MpGtKg",
-          "titulo": "AO VIVO: TENNESSEE TITANS X LAS VEGAS RAIDERS | NFL 2026/27 | SEMANA 16 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/xH2-6MpGtKg/hqdefault.jpg?v=6b2598e5",
-          "horarioAgendadoUTC": "2026-12-27T20:00:00Z",
-          "horarioBrasilia": "27/12, 17:00",
-          "link": "https://www.youtube.com/watch?v=xH2-6MpGtKg"
+          "videoId": "CYK5PqoCwS0",
+          "titulo": "CENTRAL DO MERCADO AO VIVO: AS ÚLTIMAS DO VAI E VEM DO FUTEBOL BRASILEIRO E MUNDIAL| ge tv",
+          "thumbnail": "https://i.ytimg.com/vi/CYK5PqoCwS0/hqdefault.jpg?v=6b31638b",
+          "horarioAgendadoUTC": "2026-12-28T14:00:00Z",
+          "horarioBrasilia": "28/12, 11:00",
+          "link": "https://www.youtube.com/watch?v=CYK5PqoCwS0"
         }
       ],
       "erro": null
@@ -72,25 +48,8 @@
       "canalId": "UCw5-xj3AKqEizC7MvHaIPqA",
       "nome": "ESPN Brasil",
       "logo": "https://yt3.ggpht.com/atSFp-_qcwnDISOTP77d1_noGzZ0fQ-ogLumFMNzdDJVWbJwueHbDeeSAezGe0gKgf9zmx8YgQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 2,
-      "lives": [
-        {
-          "videoId": "S6Aiw7-s0Nk",
-          "titulo": "SANTA CLARA X ESTRELA AMADORA AO VIVO: JOGO DO CAMPEONATO PORTUGUÊS COM IMAGENS E DE GRAÇA | ESPN",
-          "thumbnail": "https://i.ytimg.com/vi/S6Aiw7-s0Nk/hqdefault.jpg?v=6b242d2d",
-          "horarioAgendadoUTC": "2026-12-27T15:30:00Z",
-          "horarioBrasilia": "27/12, 12:30",
-          "link": "https://www.youtube.com/watch?v=S6Aiw7-s0Nk"
-        },
-        {
-          "videoId": "wN1ZlH0EwJc",
-          "titulo": "NFL REDZONE AO VIVO: ASSISTA AO MELHOR DOS JOGOS DA SEMANA 16 DA NFL",
-          "thumbnail": "https://i.ytimg.com/vi/wN1ZlH0EwJc/hqdefault.jpg?v=6b2811dd",
-          "horarioAgendadoUTC": "2026-12-27T17:30:00Z",
-          "horarioBrasilia": "27/12, 14:30",
-          "link": "https://www.youtube.com/watch?v=wN1ZlH0EwJc"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
@@ -100,12 +59,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "dzcW_CLNgA4",
-          "titulo": "AL NASSR X AL KHOLOOD | REPRISE | SAUDI PRO LEAGUE",
-          "thumbnail": "https://i.ytimg.com/vi/dzcW_CLNgA4/hqdefault.jpg?v=6b2fd0d7",
-          "horarioAgendadoUTC": "2026-12-27T15:00:00Z",
-          "horarioBrasilia": "27/12, 12:00",
-          "link": "https://www.youtube.com/watch?v=dzcW_CLNgA4"
+          "videoId": "qELdZpjXRic",
+          "titulo": "VILA NOVA X ATLÉTICO-GO | PLAYOFF DE ACESSO | REPRISE I BRASILEIRÃO SÉRIE B",
+          "thumbnail": "https://i.ytimg.com/vi/qELdZpjXRic/hqdefault.jpg?v=6b2fd1f0",
+          "horarioAgendadoUTC": "2026-12-28T17:00:00Z",
+          "horarioBrasilia": "28/12, 14:00",
+          "link": "https://www.youtube.com/watch?v=qELdZpjXRic"
         }
       ],
       "erro": null
@@ -133,12 +92,12 @@
       "totalLives": 1,
       "lives": [
         {
-          "videoId": "jB2P45_NZkw",
-          "titulo": "MODENA X PALERMO: AO VIVO, COM IMAGENS E EXCLUSIVO | RODADA 19 | SÉRIE B ITALIANA",
-          "thumbnail": "https://i.ytimg.com/vi/jB2P45_NZkw/hqdefault.jpg?v=6b218431",
-          "horarioAgendadoUTC": "2026-12-27T11:00:00Z",
-          "horarioBrasilia": "27/12, 08:00",
-          "link": "https://www.youtube.com/watch?v=jB2P45_NZkw"
+          "videoId": "p08CXDtE2CU",
+          "titulo": "GLOBE SOCCER AWARDS AO VIVO, COM IMAGENS E EXCLUSIVO",
+          "thumbnail": "https://i.ytimg.com/vi/p08CXDtE2CU/hqdefault.jpg?v=6b318823",
+          "horarioAgendadoUTC": "2026-12-28T16:00:00Z",
+          "horarioBrasilia": "28/12, 13:00",
+          "link": "https://www.youtube.com/watch?v=p08CXDtE2CU"
         }
       ],
       "erro": null
@@ -155,17 +114,8 @@
       "canalId": "UCH-BU-Os3JSo2L8lBQxE8KA",
       "nome": "Xsports",
       "logo": "https://yt3.ggpht.com/CTQyaT5nUAWjH0Vb-WIOrecZ3f4mAlS1N4niAFtIAX-g8gpTxITlkOY-dnRyh3th_1HxJ7KE=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "u-N1joRlTgs",
-          "titulo": "AO VIVO: MINAS X FLAMENGO | NBB",
-          "thumbnail": "https://i.ytimg.com/vi/u-N1joRlTgs/hqdefault.jpg?v=6b26af2e",
-          "horarioAgendadoUTC": "2026-12-27T20:00:00Z",
-          "horarioBrasilia": "27/12, 17:00",
-          "link": "https://www.youtube.com/watch?v=u-N1joRlTgs"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
@@ -180,87 +130,63 @@
       "canalId": "UCfi9IhipFGSa0eD_EA8JHrA",
       "nome": "Canal GoLBrasil ",
       "logo": "https://yt3.ggpht.com/jH0azzxNbxmjDmzpzqV94Rnq0l3VUzxNinwPx4MqjEOTfkqbiCIxm-M0CQogVux0Z9_QJzy6=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 10,
+      "totalLives": 7,
       "lives": [
         {
-          "videoId": "1PwELVLY4t0",
+          "videoId": "MOo_y2zVxGc",
+          "titulo": "VASCO (RJ) X GUARANI (SP) I TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/MOo_y2zVxGc/hqdefault.jpg?v=6b30256f",
+          "horarioAgendadoUTC": "2026-12-28T11:00:00Z",
+          "horarioBrasilia": "28/12, 08:00",
+          "link": "https://www.youtube.com/watch?v=MOo_y2zVxGc"
+        },
+        {
+          "videoId": "jsM08iy86Dk",
+          "titulo": "BOTAFOGO (RJ) X FLAMENGO (RJ) I TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/jsM08iy86Dk/hqdefault.jpg?v=6b2f03e7",
+          "horarioAgendadoUTC": "2026-12-28T12:00:00Z",
+          "horarioBrasilia": "28/12, 09:00",
+          "link": "https://www.youtube.com/watch?v=jsM08iy86Dk"
+        },
+        {
+          "videoId": "Og8qTbBEtvs",
+          "titulo": "GUARANI (SP) X BOTAFOGO (RJ) I TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/Og8qTbBEtvs/hqdefault.jpg?v=6b2f049d",
+          "horarioAgendadoUTC": "2026-12-28T13:15:00Z",
+          "horarioBrasilia": "28/12, 10:15",
+          "link": "https://www.youtube.com/watch?v=Og8qTbBEtvs"
+        },
+        {
+          "videoId": "CTMphtWKwN8",
           "titulo": "FLAMENGO (RJ) X VASCO (RJ) I TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/1PwELVLY4t0/hqdefault.jpg?v=6b3024ff",
-          "horarioAgendadoUTC": "2026-12-27T10:40:00Z",
-          "horarioBrasilia": "27/12, 07:40",
-          "link": "https://www.youtube.com/watch?v=1PwELVLY4t0"
+          "thumbnail": "https://i.ytimg.com/vi/CTMphtWKwN8/hqdefault.jpg?v=6b2f059d",
+          "horarioAgendadoUTC": "2026-12-28T14:15:00Z",
+          "horarioBrasilia": "28/12, 11:15",
+          "link": "https://www.youtube.com/watch?v=CTMphtWKwN8"
         },
         {
-          "videoId": "beS5jdcQTDA",
-          "titulo": "AO VIVO: HEARTS X HIBERNIAN I LIGA DA ESCÓCIA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/beS5jdcQTDA/hqdefault.jpg?v=6b2c2345",
-          "horarioAgendadoUTC": "2026-12-27T12:00:00Z",
-          "horarioBrasilia": "27/12, 09:00",
-          "link": "https://www.youtube.com/watch?v=beS5jdcQTDA"
+          "videoId": "v3cnBEVM8BQ",
+          "titulo": "BRASIL X CABO VERDE I COPA DAS NAÇÕES DE FUTSAL",
+          "thumbnail": "https://i.ytimg.com/vi/v3cnBEVM8BQ/hqdefault.jpg?v=6b31c2b0",
+          "horarioAgendadoUTC": "2026-12-28T15:30:00Z",
+          "horarioBrasilia": "28/12, 12:30",
+          "link": "https://www.youtube.com/watch?v=v3cnBEVM8BQ"
         },
         {
-          "videoId": "Ry6Q-uh3mIo",
-          "titulo": "VASCO (RJ) X BOTAFOGO (RJ) I TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/Ry6Q-uh3mIo/hqdefault.jpg?v=6b2f0240",
-          "horarioAgendadoUTC": "2026-12-27T14:00:00Z",
-          "horarioBrasilia": "27/12, 11:00",
-          "link": "https://www.youtube.com/watch?v=Ry6Q-uh3mIo"
+          "videoId": "zqsFXH6l_lg",
+          "titulo": "FLAMENGO (BRA) X BOLIVAR (BOL) I LIBERTADORES SUB-20 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/zqsFXH6l_lg/hqdefault.jpg?v=6b3043a0",
+          "horarioAgendadoUTC": "2026-12-28T21:00:00Z",
+          "horarioBrasilia": "28/12, 18:00",
+          "link": "https://www.youtube.com/watch?v=zqsFXH6l_lg"
         },
         {
-          "videoId": "IYfEz9ILjis",
-          "titulo": "FLAMENGO (RJ) X GUARANI (SP) I TORNEIO RIO SÃO PAULO DE BEACH SOCCER I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/IYfEz9ILjis/hqdefault.jpg?v=6b2f02b9",
-          "horarioAgendadoUTC": "2026-12-27T15:00:00Z",
-          "horarioBrasilia": "27/12, 12:00",
-          "link": "https://www.youtube.com/watch?v=IYfEz9ILjis"
-        },
-        {
-          "videoId": "h6Y0PgLXjds",
-          "titulo": "FUTEVÔLEI I DESAFIO INTERNACIONAL I BRASIL X ARGENTINA",
-          "thumbnail": "https://i.ytimg.com/vi/h6Y0PgLXjds/hqdefault.jpg",
-          "horarioAgendadoUTC": "2026-12-27T16:00:00Z",
-          "horarioBrasilia": "27/12, 13:00",
-          "link": "https://www.youtube.com/watch?v=h6Y0PgLXjds"
-        },
-        {
-          "videoId": "FKOji5eVt-A",
-          "titulo": "AO VIVO: BARCELONA X INTER I LIGA ESPANHOLA DE FUTSAL I  CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/FKOji5eVt-A/hqdefault.jpg?v=6b29dcfc",
-          "horarioAgendadoUTC": "2026-12-27T17:00:00Z",
-          "horarioBrasilia": "27/12, 14:00",
-          "link": "https://www.youtube.com/watch?v=FKOji5eVt-A"
-        },
-        {
-          "videoId": "mZB50VN_0aA",
-          "titulo": "BRØNDBY X MIDTJYLLAND I LIGA DA DINAMARCA 2026/27 I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/mZB50VN_0aA/hqdefault.jpg?v=6b3064f6",
-          "horarioAgendadoUTC": "2026-12-27T19:00:00Z",
-          "horarioBrasilia": "27/12, 16:00",
-          "link": "https://www.youtube.com/watch?v=mZB50VN_0aA"
-        },
-        {
-          "videoId": "07BLqczbnBY",
-          "titulo": "THUN X BASEL I LIGA DA SUÍÇA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/07BLqczbnBY/hqdefault.jpg?v=6b306555",
-          "horarioAgendadoUTC": "2026-12-27T21:00:00Z",
-          "horarioBrasilia": "27/12, 18:00",
-          "link": "https://www.youtube.com/watch?v=07BLqczbnBY"
-        },
-        {
-          "videoId": "3Vzd7wBSjvE",
-          "titulo": "SLAVIA PRAGA X SLOVAN LIBEREC I LIGA CHECA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/3Vzd7wBSjvE/hqdefault.jpg?v=6b3065d3",
-          "horarioAgendadoUTC": "2026-12-27T23:00:00Z",
-          "horarioBrasilia": "27/12, 20:00",
-          "link": "https://www.youtube.com/watch?v=3Vzd7wBSjvE"
-        },
-        {
-          "videoId": "FMHmDUEUXzU",
-          "titulo": "UNIVERSITÁRIO X SPORTING CRISTAL I LIGA PERUANA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/FMHmDUEUXzU/hqdefault.jpg?v=6b30663e",
-          "horarioAgendadoUTC": "2026-12-28T01:00:00Z",
-          "horarioBrasilia": "27/12, 22:00",
-          "link": "https://www.youtube.com/watch?v=FMHmDUEUXzU"
+          "videoId": "sJlnJgu4pnY",
+          "titulo": "PALMEIRAS (BRA) X OLÍMPIA (PAR) I LIBERTADORES SUB-20 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/sJlnJgu4pnY/hqdefault.jpg?v=6b304448",
+          "horarioAgendadoUTC": "2026-12-28T23:00:00Z",
+          "horarioBrasilia": "28/12, 20:00",
+          "link": "https://www.youtube.com/watch?v=sJlnJgu4pnY"
         }
       ],
       "erro": null
