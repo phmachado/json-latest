@@ -1,39 +1,21 @@
 {
-  "geradoEm": "2026-12-31T09:58:23.620Z",
-  "data": "2026-12-31",
+  "geradoEm": "2027-01-01T09:58:18.130Z",
+  "data": "2027-01-01",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "nome": "CazéTV",
       "logo": "https://yt3.ggpht.com/E87tonqG3-1IJS_oOyNrqY_3FC7ng4kDboZKuVA4lJzFMMceTuczH6rHRoSduBDux9CccbNypQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "GqeC6IpldRI",
-          "titulo": "REVEJA A CAMPANHA DO TÍTULO DA ESPANHA NA COPA DO MUNDO FIFA™️ 2026",
-          "thumbnail": "https://i.ytimg.com/vi/GqeC6IpldRI/hqdefault.jpg?v=6b32aa9b",
-          "horarioAgendadoUTC": "2026-12-31T12:00:00Z",
-          "horarioBrasilia": "31/12, 09:00",
-          "link": "https://www.youtube.com/watch?v=GqeC6IpldRI"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
       "canalId": "UCgCKagVhzGnZcuP9bSMgMCg",
       "nome": "ge tv",
       "logo": "https://yt3.ggpht.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 1,
-      "lives": [
-        {
-          "videoId": "2E59LPoiIWE",
-          "titulo": "AO VIVO: BALTIMORE RAVENS X CINCINNATI BENGALS | NFL 2026/27 | SEMANA 17 | ge tv",
-          "thumbnail": "https://i.ytimg.com/vi/2E59LPoiIWE/hqdefault.jpg?v=6b22f9bd",
-          "horarioAgendadoUTC": "2027-01-01T00:55:00Z",
-          "horarioBrasilia": "31/12, 21:55",
-          "link": "https://www.youtube.com/watch?v=2E59LPoiIWE"
-        }
-      ],
+      "totalLives": 0,
+      "lives": [],
       "erro": null
     },
     {
@@ -59,20 +41,20 @@
       "totalLives": 2,
       "lives": [
         {
-          "videoId": "h0mZisX8g1g",
-          "titulo": "AL ETTFIAQ X AL FAYHA | AO VIVO E COM IMAGENS  | SAUDI PRO LEAGUE",
-          "thumbnail": "https://i.ytimg.com/vi/h0mZisX8g1g/hqdefault.jpg?v=6b2ad936",
-          "horarioAgendadoUTC": "2026-12-31T13:10:00Z",
-          "horarioBrasilia": "31/12, 10:10",
-          "link": "https://www.youtube.com/watch?v=h0mZisX8g1g"
+          "videoId": "eB6gibEnm1o",
+          "titulo": "NEOM X AL AHLI | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
+          "thumbnail": "https://i.ytimg.com/vi/eB6gibEnm1o/hqdefault.jpg?v=6b2adae2",
+          "horarioAgendadoUTC": "2027-01-01T13:30:00Z",
+          "horarioBrasilia": "01/01, 10:30",
+          "link": "https://www.youtube.com/watch?v=eB6gibEnm1o"
         },
         {
-          "videoId": "679mDBqfv6Y",
-          "titulo": "AL ITTIHAD X AL TAAWOUN | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
-          "thumbnail": "https://i.ytimg.com/vi/679mDBqfv6Y/hqdefault.jpg?v=6b2ada44",
-          "horarioAgendadoUTC": "2026-12-31T16:30:00Z",
-          "horarioBrasilia": "31/12, 13:30",
-          "link": "https://www.youtube.com/watch?v=679mDBqfv6Y"
+          "videoId": "oNV4if5usPQ",
+          "titulo": "AL NASSR X AL HILAL | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
+          "thumbnail": "https://i.ytimg.com/vi/oNV4if5usPQ/hqdefault.jpg?v=6b2adbb3",
+          "horarioAgendadoUTC": "2027-01-01T15:30:00Z",
+          "horarioBrasilia": "01/01, 12:30",
+          "link": "https://www.youtube.com/watch?v=oNV4if5usPQ"
         }
       ],
       "erro": null
@@ -132,52 +114,52 @@
       "totalLives": 6,
       "lives": [
         {
-          "videoId": "lSH0NkDFYo8",
-          "titulo": "BRASIL X ITÁLIA - FEM I BRASIL X PORTUGAL - MAS I MUNDIALITO DE BEACH SOCCER 2026",
-          "thumbnail": "https://i.ytimg.com/vi/lSH0NkDFYo8/hqdefault.jpg?v=6b35c798",
-          "horarioAgendadoUTC": "2026-12-31T11:00:00Z",
-          "horarioBrasilia": "31/12, 08:00",
-          "link": "https://www.youtube.com/watch?v=lSH0NkDFYo8"
+          "videoId": "oKc0SNQgFsY",
+          "titulo": "DALIAN YINGBO X JINMEN TIGER I SUPERLIGA DA CHINA I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/oKc0SNQgFsY/hqdefault.jpg?v=6b36e0cf",
+          "horarioAgendadoUTC": "2027-01-01T06:25:00Z",
+          "horarioBrasilia": "01/01, 03:25",
+          "link": "https://www.youtube.com/watch?v=oKc0SNQgFsY"
         },
         {
-          "videoId": "jYQPotvnLzw",
-          "titulo": "FINAL I BRASIL X AFEGANISTÃO I COPA DAS NAÇÕES DE FUTSAL 2026",
-          "thumbnail": "https://i.ytimg.com/vi/jYQPotvnLzw/hqdefault.jpg?v=6b35c827",
-          "horarioAgendadoUTC": "2026-12-31T14:25:00Z",
-          "horarioBrasilia": "31/12, 11:25",
-          "link": "https://www.youtube.com/watch?v=jYQPotvnLzw"
+          "videoId": "WyyVVcsKVWA",
+          "titulo": "SEMIFINAL I BOCA JUNIORS  (ARG) X JARAGUÁ (BRA) I SUPER CLÁSSICO DAS AMÉRICAS DE FUTSAL",
+          "thumbnail": "https://i.ytimg.com/vi/WyyVVcsKVWA/hqdefault.jpg?v=6b36ed59",
+          "horarioAgendadoUTC": "2027-01-01T09:15:00Z",
+          "horarioBrasilia": "01/01, 06:15",
+          "link": "https://www.youtube.com/watch?v=WyyVVcsKVWA"
         },
         {
-          "videoId": "6LV95MD2Kb8",
-          "titulo": "YOUNG BOYS X ST. GALLEN I LIGA DA SUIÇA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/6LV95MD2Kb8/hqdefault.jpg?v=6b35c8ac",
-          "horarioAgendadoUTC": "2026-12-31T16:40:00Z",
-          "horarioBrasilia": "31/12, 13:40",
-          "link": "https://www.youtube.com/watch?v=6LV95MD2Kb8"
+          "videoId": "fHNft25KM94",
+          "titulo": "BRASIL X UCRÂNIA I FEMININO I MUNDIALITO BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/fHNft25KM94/hqdefault.jpg?v=6b36e99a",
+          "horarioAgendadoUTC": "2027-01-01T14:15:00Z",
+          "horarioBrasilia": "01/01, 11:15",
+          "link": "https://www.youtube.com/watch?v=fHNft25KM94"
         },
         {
-          "videoId": "_5bPbjRZ9yA",
-          "titulo": "BODO/GLIMT X VIKING I LIGA DA NORUEGA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/_5bPbjRZ9yA/hqdefault.jpg?v=6b35c922",
-          "horarioAgendadoUTC": "2026-12-31T18:55:00Z",
-          "horarioBrasilia": "31/12, 15:55",
-          "link": "https://www.youtube.com/watch?v=_5bPbjRZ9yA"
+          "videoId": "XJXPXpTO918",
+          "titulo": "BRASIL X PARAGUAI I MUNDIALITO DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/XJXPXpTO918/hqdefault.jpg?v=6b371d9f",
+          "horarioAgendadoUTC": "2027-01-01T15:30:00Z",
+          "horarioBrasilia": "01/01, 12:30",
+          "link": "https://www.youtube.com/watch?v=XJXPXpTO918"
         },
         {
-          "videoId": "b_NSDzOEx9k",
-          "titulo": "SPARTA PRAGA X PARDUBICE I LIGA CHECA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/b_NSDzOEx9k/hqdefault.jpg?v=6b35ca5e",
-          "horarioAgendadoUTC": "2026-12-31T21:15:00Z",
-          "horarioBrasilia": "31/12, 18:15",
-          "link": "https://www.youtube.com/watch?v=b_NSDzOEx9k"
+          "videoId": "7QDdwSx6JBA",
+          "titulo": "INTERNACIONAL (RS) X AVAÍ (SC) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/7QDdwSx6JBA/hqdefault.jpg?v=6b302c84",
+          "horarioAgendadoUTC": "2027-01-01T22:15:00Z",
+          "horarioBrasilia": "01/01, 19:15",
+          "link": "https://www.youtube.com/watch?v=7QDdwSx6JBA"
         },
         {
-          "videoId": "1PtEhTDyq2A",
-          "titulo": "VOJVODINA X ESTRELA VERMELHA I SUPERLIGA DA SÉRVIA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/1PtEhTDyq2A/hqdefault.jpg?v=6b344158",
-          "horarioAgendadoUTC": "2027-01-01T01:45:00Z",
-          "horarioBrasilia": "31/12, 22:45",
-          "link": "https://www.youtube.com/watch?v=1PtEhTDyq2A"
+          "videoId": "_QvfD2RXoZ0",
+          "titulo": "BRUSQUE (SC) X PARANÁ CLUBE (PR) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/_QvfD2RXoZ0/hqdefault.jpg?v=6b302cff",
+          "horarioAgendadoUTC": "2027-01-01T23:30:00Z",
+          "horarioBrasilia": "01/01, 20:30",
+          "link": "https://www.youtube.com/watch?v=_QvfD2RXoZ0"
         }
       ],
       "erro": null
