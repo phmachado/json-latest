@@ -1,13 +1,134 @@
 {
-  "geradoEm": "2027-01-01T09:58:18.130Z",
-  "data": "2027-01-01",
+  "geradoEm": "2027-01-02T09:58:18.299Z",
+  "data": "2027-01-02",
   "canais": [
     {
       "canalId": "UCZiYbVptd3PVPf4f6eR6UaQ",
       "nome": "CazéTV",
       "logo": "https://yt3.ggpht.com/E87tonqG3-1IJS_oOyNrqY_3FC7ng4kDboZKuVA4lJzFMMceTuczH6rHRoSduBDux9CccbNypQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 15,
+      "lives": [
+        {
+          "videoId": "CgfZ-nivLW0",
+          "titulo": "AO VIVO: RAYO VALLECANO X ATLÉTICO DE MADRID | LALIGA 26/27 | 18ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/CgfZ-nivLW0/hqdefault.jpg?v=6b351b83",
+          "horarioAgendadoUTC": "2027-01-02T12:30:00Z",
+          "horarioBrasilia": "02/01, 09:30",
+          "link": "https://www.youtube.com/watch?v=CgfZ-nivLW0"
+        },
+        {
+          "videoId": "LH4q0yZYHts",
+          "titulo": "AO VIVO: ARSENAL X IPSWICH TOWN | PREMIER LEAGUE 26/27 | 19ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/LH4q0yZYHts/hqdefault.jpg?v=6b3812ef",
+          "horarioAgendadoUTC": "2027-01-02T14:00:00Z",
+          "horarioBrasilia": "02/01, 11:00",
+          "link": "https://www.youtube.com/watch?v=LH4q0yZYHts"
+        },
+        {
+          "videoId": "rOK_beTFSjw",
+          "titulo": "AO VIVO: LEVANTE X VALENCIA | LALIGA 26/27 | 18ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/rOK_beTFSjw/hqdefault.jpg?v=6b33c621",
+          "horarioAgendadoUTC": "2027-01-02T14:45:00Z",
+          "horarioBrasilia": "02/01, 11:45",
+          "link": "https://www.youtube.com/watch?v=rOK_beTFSjw"
+        },
+        {
+          "videoId": "BQE8Nv8vReo",
+          "titulo": "AO VIVO (SOM AMBIENTE): STADE BRESTOIS X OLYMPIQUE MARSEILLE | LIGUE 1 26/27 | 15ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/BQE8Nv8vReo/hqdefault.jpg?v=6b381ae8",
+          "horarioAgendadoUTC": "2027-01-02T15:20:00Z",
+          "horarioBrasilia": "02/01, 12:20",
+          "link": "https://www.youtube.com/watch?v=BQE8Nv8vReo"
+        },
+        {
+          "videoId": "-ym39UHCEl8",
+          "titulo": "AO VIVO: ROMA X FROSINONE | SÉRIE A ITALIANA 26/27 | 17ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/-ym39UHCEl8/hqdefault.jpg?v=6b3662d7",
+          "horarioAgendadoUTC": "2027-01-02T16:20:00Z",
+          "horarioBrasilia": "02/01, 13:20",
+          "link": "https://www.youtube.com/watch?v=-ym39UHCEl8"
+        },
+        {
+          "videoId": "j6YVTLNO5fk",
+          "titulo": "AO VIVO: REAL SOCIEDAD X OSASUNA | LALIGA 26/27 | 18ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/j6YVTLNO5fk/hqdefault.jpg?v=6b33c696",
+          "horarioAgendadoUTC": "2027-01-02T17:00:00Z",
+          "horarioBrasilia": "02/01, 14:00",
+          "link": "https://www.youtube.com/watch?v=j6YVTLNO5fk"
+        },
+        {
+          "videoId": "TCmBPoWcB-o",
+          "titulo": "AO VIVO: ESPANYOL X BARCELONA | LALIGA 26/27 | 18ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/TCmBPoWcB-o/hqdefault.jpg?v=6b351bca",
+          "horarioAgendadoUTC": "2027-01-02T19:00:00Z",
+          "horarioBrasilia": "02/01, 16:00",
+          "link": "https://www.youtube.com/watch?v=TCmBPoWcB-o"
+        },
+        {
+          "videoId": "jFvGL8odQTk",
+          "titulo": "AO VIVO: MÔNACO X NICE | LIGUE 1 26/27 | 15ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/jFvGL8odQTk/hqdefault.jpg?v=6b351c26",
+          "horarioAgendadoUTC": "2027-01-02T19:20:00Z",
+          "horarioBrasilia": "02/01, 16:20",
+          "link": "https://www.youtube.com/watch?v=jFvGL8odQTk"
+        },
+        {
+          "videoId": "RV1Y8mKkG1Y",
+          "titulo": "AO VIVO (SOM AMBIENTE): TOULOUSE X ANGERS | LIGUE 1 26/27 | 15ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/RV1Y8mKkG1Y/hqdefault.jpg?v=6b381ae8",
+          "horarioAgendadoUTC": "2027-01-02T19:20:00Z",
+          "horarioBrasilia": "02/01, 16:20",
+          "link": "https://www.youtube.com/watch?v=RV1Y8mKkG1Y"
+        },
+        {
+          "videoId": "L1Ut7LgZo0A",
+          "titulo": "AO VIVO (SOM AMBIENTE): FC LORIENT X AUXERRE | LIGUE 1 26/27 | 15ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/L1Ut7LgZo0A/hqdefault.jpg?v=6b381ae8",
+          "horarioAgendadoUTC": "2027-01-02T19:20:00Z",
+          "horarioBrasilia": "02/01, 16:20",
+          "link": "https://www.youtube.com/watch?v=L1Ut7LgZo0A"
+        },
+        {
+          "videoId": "65D1M9QU0Ow",
+          "titulo": "AO VIVO (SOM AMBIENTE): ESTAC TROYES X RENNES | LIGUE 1 26/27 | 15ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/65D1M9QU0Ow/hqdefault.jpg?v=6b381ae8",
+          "horarioAgendadoUTC": "2027-01-02T19:20:00Z",
+          "horarioBrasilia": "02/01, 16:20",
+          "link": "https://www.youtube.com/watch?v=65D1M9QU0Ow"
+        },
+        {
+          "videoId": "T0XlqGNn6Pk",
+          "titulo": "AO VIVO: ATLÉTICO-MG X PONTE PRETA | COPINHA 2027 | 1ª RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/T0XlqGNn6Pk/hqdefault.jpg?v=6b3808bf",
+          "horarioAgendadoUTC": "2027-01-02T21:45:00Z",
+          "horarioBrasilia": "02/01, 18:45",
+          "link": "https://www.youtube.com/watch?v=T0XlqGNn6Pk"
+        },
+        {
+          "videoId": "UXV1rw4wNrE",
+          "titulo": "WTA 500 BRISBANE | PAT RAFTER ARENA | PRIMEIRA RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/UXV1rw4wNrE/hqdefault.jpg?v=6b37b3da",
+          "horarioAgendadoUTC": "2027-01-03T01:00:00Z",
+          "horarioBrasilia": "02/01, 22:00",
+          "link": "https://www.youtube.com/watch?v=UXV1rw4wNrE"
+        },
+        {
+          "videoId": "8bYRh2F2rM4",
+          "titulo": "WTA 500 BRISBANE | QUADRA 2 | PRIMEIRA RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/8bYRh2F2rM4/hqdefault.jpg?v=6b37b492",
+          "horarioAgendadoUTC": "2027-01-03T01:00:00Z",
+          "horarioBrasilia": "02/01, 22:00",
+          "link": "https://www.youtube.com/watch?v=8bYRh2F2rM4"
+        },
+        {
+          "videoId": "Pr45C4Mx_Qw",
+          "titulo": "WTA 500 BRISBANE | QUADRA 3 | PRIMEIRA RODADA",
+          "thumbnail": "https://i.ytimg.com/vi/Pr45C4Mx_Qw/hqdefault.jpg?v=6b37b507",
+          "horarioAgendadoUTC": "2027-01-03T01:00:00Z",
+          "horarioBrasilia": "02/01, 22:00",
+          "link": "https://www.youtube.com/watch?v=Pr45C4Mx_Qw"
+        }
+      ],
       "erro": null
     },
     {
@@ -30,8 +151,17 @@
       "canalId": "UCw5-xj3AKqEizC7MvHaIPqA",
       "nome": "ESPN Brasil",
       "logo": "https://yt3.ggpht.com/atSFp-_qcwnDISOTP77d1_noGzZ0fQ-ogLumFMNzdDJVWbJwueHbDeeSAezGe0gKgf9zmx8YgQ=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 1,
+      "lives": [
+        {
+          "videoId": "PQ37s9GksJE",
+          "titulo": "NOTTINGHAM FOREST X FULHAM AO VIVO: JOGO DA PREMIER LEAGUE COM IMAGENS E DE GRAÇA | ESPN",
+          "thumbnail": "https://i.ytimg.com/vi/PQ37s9GksJE/hqdefault.jpg?v=6b301ad8",
+          "horarioAgendadoUTC": "2027-01-02T14:45:00Z",
+          "horarioBrasilia": "02/01, 11:45",
+          "link": "https://www.youtube.com/watch?v=PQ37s9GksJE"
+        }
+      ],
       "erro": null
     },
     {
@@ -41,20 +171,20 @@
       "totalLives": 2,
       "lives": [
         {
-          "videoId": "eB6gibEnm1o",
-          "titulo": "NEOM X AL AHLI | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
-          "thumbnail": "https://i.ytimg.com/vi/eB6gibEnm1o/hqdefault.jpg?v=6b2adae2",
-          "horarioAgendadoUTC": "2027-01-01T13:30:00Z",
-          "horarioBrasilia": "01/01, 10:30",
-          "link": "https://www.youtube.com/watch?v=eB6gibEnm1o"
+          "videoId": "8tPwtauB9Ho",
+          "titulo": "AL DIRIYAH X AL SHABAB | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
+          "thumbnail": "https://i.ytimg.com/vi/8tPwtauB9Ho/hqdefault.jpg?v=6b2b2663",
+          "horarioAgendadoUTC": "2027-01-02T14:45:00Z",
+          "horarioBrasilia": "02/01, 11:45",
+          "link": "https://www.youtube.com/watch?v=8tPwtauB9Ho"
         },
         {
-          "videoId": "oNV4if5usPQ",
-          "titulo": "AL NASSR X AL HILAL | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
-          "thumbnail": "https://i.ytimg.com/vi/oNV4if5usPQ/hqdefault.jpg?v=6b2adbb3",
-          "horarioAgendadoUTC": "2027-01-01T15:30:00Z",
-          "horarioBrasilia": "01/01, 12:30",
-          "link": "https://www.youtube.com/watch?v=oNV4if5usPQ"
+          "videoId": "EqWe76mVz5Y",
+          "titulo": "AL QADSIAH X AL KHALEEJ | AO VIVO E COM IMAGENS | SAUDI PRO LEAGUE",
+          "thumbnail": "https://i.ytimg.com/vi/EqWe76mVz5Y/hqdefault.jpg?v=6b2adcff",
+          "horarioAgendadoUTC": "2027-01-02T16:20:00Z",
+          "horarioBrasilia": "02/01, 13:20",
+          "link": "https://www.youtube.com/watch?v=EqWe76mVz5Y"
         }
       ],
       "erro": null
@@ -79,8 +209,25 @@
       "canalId": "UCMcc9elPZGpg6eU4i3YaCpA",
       "nome": "SportyNet",
       "logo": "https://yt3.ggpht.com/gljY0R_KSQ6j9HLIgFWayZnekdpxPfCH-aKmm_2OFV5nru3CuGMtPTL8cG0qliPcM65gtTPb=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 0,
-      "lives": [],
+      "totalLives": 2,
+      "lives": [
+        {
+          "videoId": "hgm1jVXVzTY",
+          "titulo": "FIORENTINA X LAZIO: AO VIVO E COM IMAGENS | RODADA 17 | SERIE A",
+          "thumbnail": "https://i.ytimg.com/vi/hgm1jVXVzTY/hqdefault.jpg?v=6b218b6f",
+          "horarioAgendadoUTC": "2027-01-02T14:00:00Z",
+          "horarioBrasilia": "02/01, 11:00",
+          "link": "https://www.youtube.com/watch?v=hgm1jVXVzTY"
+        },
+        {
+          "videoId": "E2EWwJ0-Eus",
+          "titulo": "MONZA X MILAN: AO VIVO E COM IMAGENS | RODADA 17 | SERIE A",
+          "thumbnail": "https://i.ytimg.com/vi/E2EWwJ0-Eus/hqdefault.jpg?v=6b218e94",
+          "horarioAgendadoUTC": "2027-01-02T19:30:00Z",
+          "horarioBrasilia": "02/01, 16:30",
+          "link": "https://www.youtube.com/watch?v=E2EWwJ0-Eus"
+        }
+      ],
       "erro": null
     },
     {
@@ -111,55 +258,79 @@
       "canalId": "UCfi9IhipFGSa0eD_EA8JHrA",
       "nome": "Canal GoLBrasil ",
       "logo": "https://yt3.ggpht.com/jH0azzxNbxmjDmzpzqV94Rnq0l3VUzxNinwPx4MqjEOTfkqbiCIxm-M0CQogVux0Z9_QJzy6=s800-c-k-c0x00ffffff-no-rj",
-      "totalLives": 6,
+      "totalLives": 9,
       "lives": [
         {
-          "videoId": "oKc0SNQgFsY",
-          "titulo": "DALIAN YINGBO X JINMEN TIGER I SUPERLIGA DA CHINA I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/oKc0SNQgFsY/hqdefault.jpg?v=6b36e0cf",
-          "horarioAgendadoUTC": "2027-01-01T06:25:00Z",
-          "horarioBrasilia": "01/01, 03:25",
-          "link": "https://www.youtube.com/watch?v=oKc0SNQgFsY"
+          "videoId": "wclxPZmMYIY",
+          "titulo": "AVAÍ (SC) X RIO BRANCO (PR) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/wclxPZmMYIY/hqdefault.jpg?v=6b3038fb",
+          "horarioAgendadoUTC": "2027-01-02T10:00:00Z",
+          "horarioBrasilia": "02/01, 07:00",
+          "link": "https://www.youtube.com/watch?v=wclxPZmMYIY"
         },
         {
-          "videoId": "WyyVVcsKVWA",
-          "titulo": "SEMIFINAL I BOCA JUNIORS  (ARG) X JARAGUÁ (BRA) I SUPER CLÁSSICO DAS AMÉRICAS DE FUTSAL",
-          "thumbnail": "https://i.ytimg.com/vi/WyyVVcsKVWA/hqdefault.jpg?v=6b36ed59",
-          "horarioAgendadoUTC": "2027-01-01T09:15:00Z",
-          "horarioBrasilia": "01/01, 06:15",
-          "link": "https://www.youtube.com/watch?v=WyyVVcsKVWA"
+          "videoId": "76sEMuNgfiQ",
+          "titulo": "BRUSQUE (SC) X INTERNACIONAL (RS) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/76sEMuNgfiQ/hqdefault.jpg?v=6b303918",
+          "horarioAgendadoUTC": "2027-01-02T11:15:00Z",
+          "horarioBrasilia": "02/01, 08:15",
+          "link": "https://www.youtube.com/watch?v=76sEMuNgfiQ"
         },
         {
-          "videoId": "fHNft25KM94",
-          "titulo": "BRASIL X UCRÂNIA I FEMININO I MUNDIALITO BEACH SOCCER I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/fHNft25KM94/hqdefault.jpg?v=6b36e99a",
-          "horarioAgendadoUTC": "2027-01-01T14:15:00Z",
-          "horarioBrasilia": "01/01, 11:15",
-          "link": "https://www.youtube.com/watch?v=fHNft25KM94"
+          "videoId": "yy7U9PVwv7o",
+          "titulo": "AO VIVO: DUNDEE X DUNDEE UNITED I LIGA DA ESCÓCIA I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/yy7U9PVwv7o/hqdefault.jpg?v=6b2c25d6",
+          "horarioAgendadoUTC": "2027-01-02T12:30:00Z",
+          "horarioBrasilia": "02/01, 09:30",
+          "link": "https://www.youtube.com/watch?v=yy7U9PVwv7o"
         },
         {
-          "videoId": "XJXPXpTO918",
-          "titulo": "BRASIL X PARAGUAI I MUNDIALITO DE BEACH SOCCER I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/XJXPXpTO918/hqdefault.jpg?v=6b371d9f",
-          "horarioAgendadoUTC": "2027-01-01T15:30:00Z",
-          "horarioBrasilia": "01/01, 12:30",
-          "link": "https://www.youtube.com/watch?v=XJXPXpTO918"
+          "videoId": "JTyYjqEYdnQ",
+          "titulo": "BRASIL X ESPANHA I MUNDIALITO DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/JTyYjqEYdnQ/hqdefault.jpg?v=6b383ee0",
+          "horarioAgendadoUTC": "2027-01-02T14:40:00Z",
+          "horarioBrasilia": "02/01, 11:40",
+          "link": "https://www.youtube.com/watch?v=JTyYjqEYdnQ"
         },
         {
-          "videoId": "7QDdwSx6JBA",
-          "titulo": "INTERNACIONAL (RS) X AVAÍ (SC) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/7QDdwSx6JBA/hqdefault.jpg?v=6b302c84",
-          "horarioAgendadoUTC": "2027-01-01T22:15:00Z",
-          "horarioBrasilia": "01/01, 19:15",
-          "link": "https://www.youtube.com/watch?v=7QDdwSx6JBA"
+          "videoId": "jknHhNfj4vY",
+          "titulo": "PALMA X BARCELONA I LIGA ESPANHOLA DE FUTSAL I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/jknHhNfj4vY/hqdefault.jpg?v=6b383f8f",
+          "horarioAgendadoUTC": "2027-01-02T16:50:00Z",
+          "horarioBrasilia": "02/01, 13:50",
+          "link": "https://www.youtube.com/watch?v=jknHhNfj4vY"
         },
         {
-          "videoId": "_QvfD2RXoZ0",
-          "titulo": "BRUSQUE (SC) X PARANÁ CLUBE (PR) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
-          "thumbnail": "https://i.ytimg.com/vi/_QvfD2RXoZ0/hqdefault.jpg?v=6b302cff",
-          "horarioAgendadoUTC": "2027-01-01T23:30:00Z",
-          "horarioBrasilia": "01/01, 20:30",
-          "link": "https://www.youtube.com/watch?v=_QvfD2RXoZ0"
+          "videoId": "t9OHIhgoKFU",
+          "titulo": "AVAÍ (SC) X PARANÁ CLUBE (PR) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/t9OHIhgoKFU/hqdefault.jpg?v=6b302e41",
+          "horarioAgendadoUTC": "2027-01-02T19:00:00Z",
+          "horarioBrasilia": "02/01, 16:00",
+          "link": "https://www.youtube.com/watch?v=t9OHIhgoKFU"
+        },
+        {
+          "videoId": "0x200j_EJm8",
+          "titulo": "BRUSQUE (SC) X INTERNACIONAL (RS) I COPA SUL DE BEACH SOCCER I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/0x200j_EJm8/hqdefault.jpg?v=6b302eaa",
+          "horarioAgendadoUTC": "2027-01-02T20:30:00Z",
+          "horarioBrasilia": "02/01, 17:30",
+          "link": "https://www.youtube.com/watch?v=0x200j_EJm8"
+        },
+        {
+          "videoId": "3bYDnwYIlzk",
+          "titulo": "FINAL I FLAMENGO (BRA) X SANTIAGO WANDERES (CHI) I FINAL I LIBERTADORES SUB20 I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/3bYDnwYIlzk/hqdefault.jpg?v=6b3046fa",
+          "horarioAgendadoUTC": "2027-01-02T23:00:00Z",
+          "horarioBrasilia": "02/01, 20:00",
+          "link": "https://www.youtube.com/watch?v=3bYDnwYIlzk"
+        },
+        {
+          "videoId": "EBKZzGv2qqM",
+          "titulo": "LOKOMOTIV MOSCOU X SPARTAK MOSCOU I LIGA DA RÚSSIA I CANAL GOL BRASIL",
+          "thumbnail": "https://i.ytimg.com/vi/EBKZzGv2qqM/hqdefault.jpg?v=6b384111",
+          "horarioAgendadoUTC": "2027-01-03T01:00:00Z",
+          "horarioBrasilia": "02/01, 22:00",
+          "link": "https://www.youtube.com/watch?v=EBKZzGv2qqM"
         }
       ],
       "erro": null
